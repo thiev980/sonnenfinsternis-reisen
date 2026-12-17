@@ -5,6 +5,7 @@ import { zahl } from '../../../lib/format.js';
 import Stay22Karte from '../../../components/Stay22Karte.astro';
 import { headerBild } from '../../../lib/bilder';
 import Headerbild from '../../../components/Headerbild.astro';
+import { ortRobots } from '../../../lib/indexierung';
 
 export async function getStaticPaths() {
   return orte.map((ort) => ({ params: { slug: ort.slug }, props: { ort } }));
@@ -41,6 +42,7 @@ const schema = [{
   description={`${ort.name} (${ort.land}): geomagnetische Breite, Dunkelstunden und Wolkenwahrscheinlichkeit Monat für Monat - beste Reisezeit ${MONATSNAME[ort.bester_monat]}.`}
   schema={schema}
   bild={bild}
+  robots={ortRobots('nordlicht', ort.slug)}
 >
   <article class="ortsseite">
   <p class="brotkrumen"><a href="/nordlichter/orte">Alle Orte</a> → {ort.name}</p>

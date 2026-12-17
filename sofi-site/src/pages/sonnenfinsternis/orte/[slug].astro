@@ -5,6 +5,7 @@ import { zahl, score } from '../../../lib/format.js';
 import Stay22Karte from '../../../components/Stay22Karte.astro';
 import { headerBild } from '../../../lib/bilder';
 import Headerbild from '../../../components/Headerbild.astro';
+import { ortRobots } from '../../../lib/indexierung';
 
 export function getStaticPaths() {
   return orte.map((ort) => ({ params: { slug: ort.slug }, props: { ort } }));
@@ -101,7 +102,7 @@ const schema = [
   },
 ];
 ---
-<Base title={titel} description={beschreibung} schema={schema} bild={bild}>
+<Base title={titel} description={beschreibung} schema={schema} bild={bild} robots={ortRobots('sonnenfinsternis', ort.slug)}>
   <article class="ortsseite">
     <p class="brotkrumen"><a href="/sonnenfinsternis/orte">Alle Orte</a> → {ort.name}</p>
     <h1>Sonnenfinsternis 2027 in {ort.name}</h1>

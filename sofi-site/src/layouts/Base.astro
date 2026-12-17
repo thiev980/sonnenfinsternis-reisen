@@ -11,9 +11,11 @@ interface Props {
   description: string;
   schema?: object[];
   noindex?: boolean;
+  robots?: string;  // z.B. 'noindex, follow' (Plan B Ortsseiten); noindex hat Vorrang
   bild?: Bild;   // Headerbild der Seite → og:image (1200×630) und og:image:alt
 }
-const { title, description, schema = [], noindex = false, bild } = Astro.props;
+const { title, description, schema = [], noindex = false, robots, bild } = Astro.props;
+const robotsWert = noindex ? 'noindex, nofollow' : robots;
 const og = bild ? await getImage({ src: bild.src, width: 1200, height: 630, fit: 'cover', position: sharpPosition(bild.meta.fokus), format: 'jpg' }) : undefined;
 const sauber = Astro.url.pathname.replace(/\/index\.html$/, '/').replace(/\.html$/, '');
 const canonicalPfad = sauber !== '/' && sauber.endsWith('/') ? sauber.slice(0, -1) : sauber;
@@ -52,7 +54,7 @@ const nlText = inSofi
     {bild!.meta.alt && <meta property="og:image:alt" content={bild!.meta.alt} />}
     <meta name="twitter:card" content="summary_large_image" />
   </>}
-  {noindex && <meta name="robots" content="noindex, nofollow" />}
+  {robotsWert && <meta name="robots" content={robotsWert} />}
   {schema.map((s) => (
     <script type="application/ld+json" set:html={JSON.stringify(s)} />
   ))}

@@ -1,0 +1,30 @@
+{
+  "_kommentar": "Plan B (17.12.2026): Nur die hier gelisteten Ortsseiten sind indexierbar. Alle anderen Ortsseiten bekommen <meta name=robots content='noindex, follow'> und fehlen in der Sitemap. Solange 'aktiv' false ist, ändert sich nichts. Wieder öffnen: Slug in die Liste aufnehmen (wenige pro Woche) und Datum in 'protokoll' festhalten.",
+  "aktiv": false,
+  "sonnenfinsternis": [
+    "djerba",
+    "marsa-alam",
+    "tarifa",
+    "sfax",
+    "cadiz",
+    "estepona",
+    "sousse",
+    "kairouan",
+    "luxor",
+    "sohag",
+    "asilah",
+    "jerez",
+    "melilla",
+    "vejer"
+  ],
+  "nordlicht": [
+    "kiruna",
+    "abisko",
+    "saariselkae",
+    "rovaniemi",
+    "fairbanks"
+  ],
+  "protokoll": [
+    { "datum": "2026-12-17", "notiz": "Liste erstellt (13 Überarbeitung + 6 noch indexierte Seiten unverändert). Noch nicht aktiv." }
+  ]
+}

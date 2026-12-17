@@ -2,6 +2,7 @@ import type { APIRoute } from 'astro';
 import { getCollection } from 'astro:content';
 import orte from '../data/orte.json';
 import nordlichtOrte from '../data/nordlicht_orte.json';
+import { ortIndexierbar } from '../lib/indexierung';
 
 const SITE = 'https://astroreisen.com';
 
@@ -70,6 +71,7 @@ export const GET: APIRoute = async () => {
 
   // SoFi-Ortseiten — lastmod nur wenn Redaktionstext vorhanden
   for (const ort of orte as { slug: string }[]) {
+    if (!ortIndexierbar('sonnenfinsternis', ort.slug)) continue; // Plan B: noindex-Seiten nicht in die Sitemap
     urls.push({
       loc: `${SITE}/sonnenfinsternis/orte/${ort.slug}`,
       lastmod: getStandFromGlob(sofiTexte, 'sonnenfinsternis', ort.slug),
@@ -78,6 +80,7 @@ export const GET: APIRoute = async () => {
 
   // Nordlicht-Ortseiten — lastmod nur wenn Redaktionstext vorhanden
   for (const ort of nordlichtOrte as { slug: string }[]) {
+    if (!ortIndexierbar('nordlicht', ort.slug)) continue;
     urls.push({
       loc: `${SITE}/nordlichter/orte/${ort.slug}`,
       lastmod: getStandFromGlob(nordlichtTexte, 'nordlicht', ort.slug),
