@@ -44,7 +44,7 @@ Ab Zürich führt der direkte Weg also nur über Djerba. Dort verliert man aber 
 
 Sfax hat mit 5,28 den siebthöchsten SoFi-Score meiner Liste. Davor liegen nur fünf Orte in Ägypten und Bengasi in Libyen, und kein Ort mit einem Score über 5 liegt weiter nördlich. Wer Tunesien will und dabei möglichst lange Totalität, ist hier richtig. Sfax ist eine Hafen- und Industriestadt, kein Badeort. Mit einem Mietwagen ab Djerba oder Monastir lässt sich die Finsternis hier gut mit Badetagen an der Küste verbinden.
 
-Weiter: [Djerba](/sonnenfinsternis/orte/djerba), [Kairouan](/sonnenfinsternis/orte/kairouan), [Sousse – warum 99,9 % nicht reichen](/sonnenfinsternis/orte/sousse), [alle Orte nach SoFi-Score](/sonnenfinsternis/orte) und [wie ich rechne](/sonnenfinsternis/methodik).
+Weiter: [Djerba](/sonnenfinsternis/orte/djerba), [Kairouan](/sonnenfinsternis/orte/kairouan), [Sousse](/sonnenfinsternis/orte/sousse), [alle Orte nach SoFi-Score](/sonnenfinsternis/orte) und [wie ich rechne](/sonnenfinsternis/methodik).
 
 **Quellen**
 
