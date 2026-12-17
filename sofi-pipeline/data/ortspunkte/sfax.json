@@ -1,0 +1,101 @@
+[
+ {
+  "name": "Sfax Zentrum",
+  "lat": 34.74,
+  "lon": 10.76,
+  "totality_s": 339.3,
+  "totality_str": "5m 39s",
+  "sun_alt_max_deg": 56.2,
+  "km_zentrallinie": 20,
+  "km_suedgrenze": 143,
+  "km_nordgrenze": 104
+ },
+ {
+  "name": "Thyna",
+  "lat": 34.675,
+  "lon": 10.705,
+  "totality_s": 342.2,
+  "totality_str": "5m 42s",
+  "sun_alt_max_deg": 56.2,
+  "km_zentrallinie": 12,
+  "km_suedgrenze": 135,
+  "km_nordgrenze": 112
+ },
+ {
+  "name": "Sakiet Ezzit",
+  "lat": 34.805,
+  "lon": 10.76,
+  "totality_s": 335.4,
+  "totality_str": "5m 35s",
+  "sun_alt_max_deg": 56.2,
+  "km_zentrallinie": 27,
+  "km_suedgrenze": 150,
+  "km_nordgrenze": 97
+ },
+ {
+  "name": "Agareb",
+  "lat": 34.742,
+  "lon": 10.528,
+  "totality_s": 340.4,
+  "totality_str": "5m 40s",
+  "sun_alt_max_deg": 55.9,
+  "km_zentrallinie": 15,
+  "km_suedgrenze": 138,
+  "km_nordgrenze": 108
+ },
+ {
+  "name": "Mahrès",
+  "lat": 34.53,
+  "lon": 10.5,
+  "totality_s": 342.8,
+  "totality_str": "5m 43s",
+  "sun_alt_max_deg": 56.0,
+  "km_zentrallinie": 8,
+  "km_suedgrenze": 115,
+  "km_nordgrenze": 131
+ },
+ {
+  "name": "Kerkennah, Sidi Youssef",
+  "lat": 34.653,
+  "lon": 11.0,
+  "totality_s": 342.0,
+  "totality_str": "5m 42s",
+  "sun_alt_max_deg": 56.5,
+  "km_zentrallinie": 15,
+  "km_suedgrenze": 138,
+  "km_nordgrenze": 108
+ },
+ {
+  "name": "Kerkennah, Remla",
+  "lat": 34.712,
+  "lon": 11.195,
+  "totality_s": 337.5,
+  "totality_str": "5m 38s",
+  "sun_alt_max_deg": 56.7,
+  "km_zentrallinie": 26,
+  "km_suedgrenze": 149,
+  "km_nordgrenze": 98
+ },
+ {
+  "name": "Kerkennah, El Attaya",
+  "lat": 34.86,
+  "lon": 11.28,
+  "totality_s": 323.1,
+  "totality_str": "5m 23s",
+  "sun_alt_max_deg": 56.7,
+  "km_zentrallinie": 43,
+  "km_suedgrenze": 167,
+  "km_nordgrenze": 80
+ },
+ {
+  "name": "El Jem",
+  "lat": 35.296,
+  "lon": 10.707,
+  "totality_s": 263.6,
+  "totality_str": "4m 24s",
+  "sun_alt_max_deg": 55.9,
+  "km_zentrallinie": 79,
+  "km_suedgrenze": 202,
+  "km_nordgrenze": 45
+ }
+]

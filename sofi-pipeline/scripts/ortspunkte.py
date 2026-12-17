@@ -29,6 +29,17 @@ PUNKTE = {
         ("Guellala", 33.729, 10.866),
         ("Ajim", 33.719, 10.749),
     ],
+    "sfax": [
+        ("Sfax Zentrum", 34.740, 10.760),
+        ("Thyna", 34.675, 10.705),
+        ("Sakiet Ezzit", 34.805, 10.760),
+        ("Agareb", 34.742, 10.528),
+        ("Mahrès", 34.530, 10.500),
+        ("Kerkennah, Sidi Youssef", 34.653, 11.000),
+        ("Kerkennah, Remla", 34.712, 11.195),
+        ("Kerkennah, El Attaya", 34.860, 11.280),
+        ("El Jem", 35.296, 10.707),
+    ],
 }
 
 

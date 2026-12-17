@@ -18,7 +18,7 @@ const [ort] = orte;
       {orte.map((o) => (
         <tr style={o.slug === ort.slug ? 'font-weight:600' : undefined}>
           <td>{o.slug === ort.slug ? <strong>{o.name}</strong> : <a href={`/sonnenfinsternis/orte/${o.slug}`}>{o.name}</a>}</td>
-          <td>{o.is_total ? o.totality_str : `– (${zahl(o.obscuration_pct)} %)`}</td>
+          <td>{o.is_total ? o.totality_str : `nicht total (${zahl(o.obscuration_pct)} %)`}</td>
           <td>{o.is_total ? `${o.c2_local.slice(0, 5)} Uhr` : '–'}</td>
           <td>{zahl(o.sun_alt_max_deg)}°</td>
           <td>{o.cloud ? `${Math.round(o.cloud.p_clear * 100)} %` : '–'}</td>

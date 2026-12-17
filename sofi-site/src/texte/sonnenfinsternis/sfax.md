@@ -1,53 +1,53 @@
 ---
-stand: Oktober 2026
+stand: Dezember 2026
+version: 2
+titel: "Sonnenfinsternis 2027 in Sfax: 5m 39s Totalität – und der Standort ist fast egal"
+beschreibung: "Sfax: Totalität um 10:08 Uhr, SoFi-Score 5,28. Meine Rechnung für neun Punkte rund um Sfax, Kerkennah und El Jem – und wie man ohne Direktflug hinkommt."
+vergleich: [djerba, kairouan, sousse, benghazi, luxor]
 ---
 
-## 5 Minuten 39 Sekunden – und kein Tourist weit und breit
+## Wo um Sfax beobachten? Fast egal
 
-Sfax ist Tunesiens zweitgrösste Stadt, ein Industrie- und Hafenort mit rund 270 000 Einwohnern, Phosphatexport und Olivenölhandel. Es ist kein Ort, den man auf einer klassischen Reiseliste findet. Und genau deshalb lohnt sich ein genauer Blick auf die Zahlen.
+Sfax liegt nur rund 20 km neben der Zentrallinie. Das hat eine praktische Folge, die man leicht übersieht: Nahe der Mitte des Kernschattens ändert sich die Dauer kaum, am Rand dagegen schnell. Ich habe die Totalität für neun Punkte rund um Sfax gerechnet:
 
-Die Totalität beginnt um 10:09 Uhr Ortszeit und dauert 5 Minuten 39 Sekunden – Rang 7 aller 56 Orte in meiner Liste. Die Sonne steht mit 56° hoch genug für freie Sicht von fast jedem Standort, aber nicht so steil wie in Ägypten (81°). Der Azimut von 112° zeigt Ost-Südost – ein Küstenort wie Sfax hat dort oft das Meer im Blick.
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Punkt</th><th>Totalität</th><th>Abstand zur Zentrallinie</th></tr></thead>
+<tbody>
+<tr><td>Mahrès (Küste, Süden)</td><td>5m 43s</td><td>8 km</td></tr>
+<tr><td>Thyna</td><td>5m 42s</td><td>12 km</td></tr>
+<tr><td>Kerkennah, Sidi Youssef</td><td>5m 42s</td><td>15 km</td></tr>
+<tr><td>Agareb (landeinwärts)</td><td>5m 40s</td><td>15 km</td></tr>
+<tr><td><strong>Sfax Zentrum</strong></td><td><strong>5m 39s</strong></td><td>20 km</td></tr>
+<tr><td>Kerkennah, Remla</td><td>5m 38s</td><td>26 km</td></tr>
+<tr><td>Sakiet Ezzit (Norden)</td><td>5m 35s</td><td>27 km</td></tr>
+<tr><td>Kerkennah, El Attaya</td><td>5m 23s</td><td>43 km</td></tr>
+<tr><td>El Jem</td><td>4m 24s</td><td>79 km</td></tr>
+</tbody>
+</table></div>
 
-## SoFi-Score 5,28 – nur Ägypten ist besser
+Zwischen Sakiet Ezzit im Norden und Mahrès im Süden liegen 8 Sekunden. Auf Djerba, das näher am Südrand der Zone liegt, sind es zwischen zwei Orten derselben Insel 48 Sekunden. Wer in Sfax übernachtet, muss am Finsternismorgen also nirgends hinfahren. Wichtiger als ein paar Sekunden sind ein freier Blick nach Ost-Südost und ein Platz ohne Gedränge.
 
-Der SoFi-Score multipliziert Totalitätsdauer mit Klarhimmel-Wahrscheinlichkeit. Sfax kommt auf 5,28 – aus 5 Minuten 39 Sekunden mal 93 % klarem Himmel. Das ist nach Marsa Alam (4,98) der… Moment: Sfax liegt tatsächlich *über* Marsa Alam. Der Score ist höher als bei jedem anderen Badeort oder jeder anderen erreichbaren Stadt ausserhalb Oberägyptens.
+Zwei Dinge folgen daraus. Die Überfahrt auf die Kerkennah-Inseln bringt keine zusätzliche Totalität: Remla liegt praktisch gleichauf mit der Stadt, der Norden der Inseln 16 Sekunden darunter. Und wer die Finsternis mit dem Amphitheater von El Jem verbinden möchte, sollte wissen, dass El Jem schon nahe an der Nordgrenze liegt. Dort dauert die Totalität 4m 24s, 75 Sekunden weniger als in Sfax.
 
-Nur Luxor (6,09), Girga (6,23), Sohag (6,22), Qena (5,98), Bengasi (5,65) und Djerba's Nachbar Gabès haben höhere Werte – alles Orte in der Wüste, in Libyen oder noch tiefer in Tunesien. Sfax ist der nördlichste Ort mit einem Score über 5.
+## Anreise: Sfax hat keine Flüge aus dem DACH-Raum
 
-Die 93 % basieren auf 30 Jahren ERA5-Klimadaten (1995–2024). Die mittlere Bewölkung liegt bei 5,4 % – vergleichbar mit Djerba (4 %) und deutlich besser als alles in Spanien oder Marokko.
+Der Flughafen Sfax-Thyna wird laut Wikipedia nur von Libyen und Paris-Orly aus angeflogen. Wer aus der Schweiz, Deutschland oder Österreich kommt, landet auf einem anderen tunesischen Flughafen und fährt weiter:
 
-## Anreise aus dem DACH-Raum – das grosse Aber
+- **Djerba**, 96 km Luftlinie südlich: saisonal unter anderem Edelweiss ab Zürich, Helvetic ab Bern, Swiss ab Genf, Nouvelair ab mehreren deutschen Flughäfen und ab Wien.
+- **Monastir**, 113 km Luftlinie nördlich: die meisten Verbindungen nach Deutschland (u.a. Nouvelair, Tunisair, Discover, Eurowings), dazu saisonal Wien, Salzburg und Bern.
+- **Enfidha**, 151 km: easyJet ab Basel-Mulhouse und Genf.
+- **Tunis**, 240 km: u.a. Frankfurt, München, Düsseldorf, Genf und Basel-Mulhouse.
 
-Hier wird es ehrlich: Sfax ist aus dem DACH-Raum schlecht erreichbar. Der Flughafen Sfax-Thyna (SFA) hat keine Verbindungen nach Deutschland, Österreich oder in die Schweiz. Die einzige europäische Linie ist Transavia nach Paris-Orly. Sonst fliegen nur libysche Airlines.
+Ab Zürich führt der direkte Weg also nur über Djerba. Dort verliert man aber nichts, wenn man nach der Landung einfach bleibt: Auf Djerba dauert die Totalität knapp eine Minute kürzer als in Sfax, dafür ist der Himmel etwas häufiger klar.
 
-Die realistischen Optionen:
+## Meine Einschätzung
 
-**Über Tunis (TUN):** Rund 270 km nördlich. Tunisair fliegt ganzjährig ab Frankfurt, Genf und Wien; saisonal kommen Nouvelair und Transavia dazu. Die Fahrt nach Sfax dauert mit dem Auto rund 3 Stunden über die Autobahn, mit dem Zug (SNCFT) rund 4 Stunden.
+Sfax hat mit 5,28 den siebthöchsten SoFi-Score meiner Liste. Davor liegen nur fünf Orte in Ägypten und Bengasi in Libyen, und kein Ort mit einem Score über 5 liegt weiter nördlich. Wer Tunesien will und dabei möglichst lange Totalität, ist hier richtig. Sfax ist eine Hafen- und Industriestadt, kein Badeort. Mit einem Mietwagen ab Djerba oder Monastir lässt sich die Finsternis hier gut mit Badetagen an der Küste verbinden.
 
-**Über Djerba (DJE):** Rund 300 km südlich. Edelweiss ab Zürich, Nouvelair ab mehreren deutschen Städten, Air Cairo ab verschiedenen Hubs. Die Fahrt nach Sfax dauert rund 3,5 Stunden.
+Weiter: [Djerba](/sonnenfinsternis/orte/djerba), [Kairouan](/sonnenfinsternis/orte/kairouan), [Sousse – warum 99,9 % nicht reichen](/sonnenfinsternis/orte/sousse), [alle Orte nach SoFi-Score](/sonnenfinsternis/orte) und [wie ich rechne](/sonnenfinsternis/methodik).
 
-**Über Monastir (MIR):** Rund 130 km nördlich. Nouvelair fliegt wöchentlich ab Berlin, Düsseldorf, Frankfurt und Hannover. Näher als Tunis, aber die Flugfrequenz ist gering (je einmal pro Woche).
+**Quellen**
 
-Keine dieser Optionen ist bequem. Sfax ist ein Ort für Reisende, die bereit sind, eine Autofahrt in Kauf zu nehmen – oder die ohnehin Tunesien bereisen und die Finsternis als Höhepunkt einplanen.
-
-## Vor Ort: Medina, Mosaiken und eine Insel
-
-Sfax ist keine Postkarte, aber hat Substanz. Die Medina ist eine der am besten erhaltenen in Tunesien – weniger touristisch als Tunis oder Sousse, dafür authentischer. Das Dar-Jellouli-Museum in einem traditionellen Stadthaus zeigt Fliesen, Holzarbeiten und Textilien. Die Kasbah bietet von ihren Türmen Blick über die Altstadt und den Hafen.
-
-Das Archäologische Museum im Rathaus besitzt eine beachtliche Sammlung römischer Mosaiken. Und 14 km südwestlich liegen die Ruinen von Thaenae (Thyna), einer römischen Siedlung mit Amphitheater.
-
-Der Tipp für eine Finsternisreise: Die Kerkennah-Inseln. Die Fähre ab Sfax braucht rund 30 Minuten. Die flachen Inseln liegen vollständig in der Totalitätszone, haben sandige Strände und kaum Bebauung – ein Beobachtungsplatz mit 360°-Horizont über dem Meer. Wer die Finsternis nicht in der Stadt erleben will, findet hier die Alternative.
-
-Im August ist Sfax heiss und trocken (um 34 °C), aber die Küstenlage bringt etwas Brise. Die Hotelauswahl ist begrenzt – Sfax ist kein Ferienort, sondern eine Geschäftsstadt. Einfache bis mittlere Hotels gibt es in der Innenstadt; für gehobene Ansprüche lohnt sich ein Blick auf die wenigen Strandresorts südlich der Stadt.
-
-## Für wen ist Sfax?
-
-Nicht für Pauschalurlauber. Sfax ist der Ort für erfahrene Reisende, die den besten SoFi-Score ausserhalb Ägyptens suchen und dafür auf Komfort verzichten können. Wer eine Woche Tunesien plant – Djerba zum Baden, Kairouan für Kultur, Sfax für die Finsternis – hat eine Reise, die sich lohnt. 5 Minuten 39 Sekunden bei 93 % klarem Himmel: besser wird es diesseits des Nils nicht.
-
-Weiter: [Djerba – einfacher erreichbar, fast so lang](/sonnenfinsternis/orte/djerba), [alle Orte nach SoFi-Score](/sonnenfinsternis/orte) und [wie ich rechne](/sonnenfinsternis/methodik).
-
-**Quellen** (abgerufen am 11.10.2026)
-
-- [Wikivoyage: Sfax](https://de.wikivoyage.org/wiki/Sfax) (Medina, Dar Jellouli, Kasbah, Archäologisches Museum, Thaenae, Kerkennah-Fähre 30 min, Flughafen 7 km)
-- [Wikipedia: Sfax–Thyna International Airport](https://en.wikipedia.org/wiki/Sfax%E2%80%93Thyna_International_Airport) (Airlines: Transavia Paris-Orly, keine DACH-Verbindungen)
-- [Aerocorner: Monastir Airport](https://aerocorner.com/airports/mir/) (Nouvelair ab Berlin, DUS, FRA, HAJ; Tunisair ab Hamburg)
+- Totalität, Uhrzeiten, Sonnenhöhe und Abstände zur Zone: eigene Berechnung (skyfield/DE421, Pfad aus eigener Geometrie), Punkte rund um Sfax mit `ortspunkte.py`, Koordinaten der Ortszentren gerundet; Distanzen als Luftlinie
+- Wolken: ERA5-Reanalyse (Copernicus Climate Change Service), eigene Auswertung
+- Flugverbindungen laut Wikipedia: [Sfax–Thyna](https://en.wikipedia.org/wiki/Sfax%E2%80%93Thyna_International_Airport) (Stand 4.9.2026), [Djerba–Zarzis](https://en.wikipedia.org/wiki/Djerba%E2%80%93Zarzis_International_Airport) (2.11.2026), [Monastir](https://en.wikipedia.org/wiki/Monastir_Habib_Bourguiba_International_Airport) (4.9.2026), [Enfidha–Hammamet](https://en.wikipedia.org/wiki/Enfidha%E2%80%93Hammamet_International_Airport) (30.11.2026), [Tunis–Carthage](https://en.wikipedia.org/wiki/Tunis%E2%80%93Carthage_International_Airport) (4.9.2026). Flugpläne für August 2027 vor der Buchung prüfen.
