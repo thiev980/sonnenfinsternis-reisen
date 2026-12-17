@@ -40,6 +40,19 @@ PUNKTE = {
         ("Kerkennah, El Attaya", 34.860, 11.280),
         ("El Jem", 35.296, 10.707),
     ],
+    # Sousse liegt ausserhalb der Zone: Ausflugsziele, Distanz = Luftlinie ab Sousse
+    "sousse": [
+        ("Sousse", 35.826, 10.637),
+        ("Port El Kantaoui", 35.892, 10.598),
+        ("Monastir", 35.778, 10.826),
+        ("Msaken", 35.733, 10.583),
+        ("Moknine", 35.633, 10.900),
+        ("Kairouan", 35.678, 10.096),
+        ("Mahdia", 35.504, 11.062),
+        ("Ksour Essef", 35.418, 10.997),
+        ("El Jem", 35.296, 10.707),
+        ("Sfax", 34.740, 10.760),
+    ],
 }
 
 
@@ -67,6 +80,7 @@ def main(slug):
         dauer = round((tc[1] - tc[0]) * 86400, 1) if len(tc) == 2 else 0.0
         out.append({
             "name": name, "lat": lat, "lon": lon,
+            "obscuration_pct": round(r["obscuration_max"] * 100, 2),
             "totality_s": dauer, "totality_str": ec.fmt_duration(dauer),
             "sun_alt_max_deg": r["sun_alt_max_deg"],
             "km_zentrallinie": round(distanz_km(lat, lon, linien["Zentrallinie"])),

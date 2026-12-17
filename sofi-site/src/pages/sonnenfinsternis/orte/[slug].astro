@@ -56,8 +56,12 @@ const nachbarn = v2
       .filter((o) => o.country === ort.country && o.slug !== ort.slug)
       .slice(0, 6);
 // Beste Alternative in der Naehe, falls der Ort nur partiell ist
+// v2: Frontmatter `alternative: <slug>` setzt sie von Hand, `alternative: keine`
+// blendet den Hinweis im Lead aus (wenn der Text die Ausflugsfrage selbst klärt).
 const alternative = ort.is_total
   ? null
+  : v2 && fm.alternative
+    ? (fm.alternative === 'keine' ? null : orte.find((o) => o.slug === fm.alternative))
   : totalOrte
       .map((o) => ({ o, d: Math.hypot(o.lat - ort.lat, o.lon - ort.lon) }))
       .sort((a, b) => a.d - b.d)[0]?.o;
@@ -176,8 +180,9 @@ const schema = v2 ? [] : [
       <>
         <p class="lead">
           Ehrliche Antwort vorweg: In {ort.name} wird die Finsternis <strong>nicht total</strong>.
-          Die Sonne wird zu {zahl(ort.obscuration_pct)} % bedeckt – viel, aber der entscheidende
-          Unterschied fehlt: Es wird nicht dunkel, die Korona bleibt unsichtbar.
+          Die Sonne wird zu {zahl(ort.obscuration_pct)} % bedeckt{v2
+            ? ', die Korona bleibt unsichtbar.'
+            : ' – viel, aber der entscheidende Unterschied fehlt: Es wird nicht dunkel, die Korona bleibt unsichtbar.'}
           {alternative && (
             <>
               {' '}Die gute Nachricht: <a href={`/sonnenfinsternis/orte/${alternative.slug}`}>{alternative.name}</a>
