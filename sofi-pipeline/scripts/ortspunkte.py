@@ -53,6 +53,16 @@ PUNKTE = {
         ("El Jem", 35.296, 10.707),
         ("Sfax", 34.740, 10.760),
     ],
+    # Kairouan liegt nahe der Nordgrenze: Gefälle über die Stadt und Ziele im Süden
+    "kairouan": [
+        ("Kairouan Medina", 35.678, 10.096),
+        ("3 km nördlich der Medina", 35.705, 10.095),
+        ("3 km südlich der Medina", 35.650, 10.100),
+        ("Chebika", 35.613, 9.933),
+        ("Haffouz", 35.633, 9.677),
+        ("Bou Hajla", 35.328, 10.050),
+        ("Sbikha", 35.933, 10.020),
+    ],
 }
 
 

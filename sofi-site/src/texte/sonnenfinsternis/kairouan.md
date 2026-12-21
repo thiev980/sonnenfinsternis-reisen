@@ -1,59 +1,51 @@
 ---
-stand: Oktober 2026
+stand: Dezember 2026
+version: 2
+titel: "Sonnenfinsternis 2027 in Kairouan: 2m 41s am Rand der Zone – und wo es länger dauert"
+beschreibung: "Kairouan liegt nur 15 km innerhalb der Nordgrenze. Meine Rechnung für sieben Punkte: Schon innerhalb der Stadt liegen 31 Sekunden zwischen Norden und Süden."
+vergleich: [sousse, sfax, djerba, tunis]
 ---
 
-## Die heilige Stadt sieht die Finsternis – knapp
+## In Kairouan zählt jeder Kilometer
 
-Kairouan ist die viertheiligste Stadt des Islam, gegründet 670, und UNESCO-Welterbe. Die Grosse Moschee (Sidi-Oqba-Moschee) ist eines der ältesten islamischen Bauwerke Nordafrikas. Und am 2. August 2027 liegt Kairouan in der Totalitätszone – gerade so.
+Kairouan liegt in der Totalitätszone, aber nur rund 15 km innerhalb ihrer Nordgrenze. Am Rand der Zone ändert sich die Dauer schnell, deshalb macht hier schon der Beobachtungsplatz innerhalb der Stadt einen Unterschied. Ich habe sieben Punkte gerechnet:
 
-Die Totalität beginnt um 10:09 Uhr Ortszeit und dauert 2 Minuten 41 Sekunden. Das ist kurz: Rang 31 von 56 Orten in meiner Liste. Die Sonne steht mit 55° hoch genug, dass die flache Stadt keine Sichtprobleme verursacht. Der Azimut von 112° zeigt Ost-Südost.
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Punkt</th><th>Luftlinie ab Medina</th><th>Totalität</th></tr></thead>
+<tbody>
+<tr><td>Sbikha (Norden)</td><td>29 km</td><td>keine (99,87 %)</td></tr>
+<tr><td>3 km nördlich der Medina</td><td>3 km</td><td>2m 25s</td></tr>
+<tr><td><strong>Medina</strong></td><td>–</td><td><strong>2m 41s</strong></td></tr>
+<tr><td>3 km südlich der Medina</td><td>3 km</td><td>2m 56s</td></tr>
+<tr><td>Chebika (Südwesten)</td><td>16 km</td><td>3m 24s</td></tr>
+<tr><td>Haffouz (Westen)</td><td>38 km</td><td>3m 32s</td></tr>
+<tr><td>Bou Hajla (Süden)</td><td>39 km</td><td>4m 41s</td></tr>
+</tbody>
+</table></div>
 
-2 Minuten 41 Sekunden sind wenig im Vergleich zu Sfax (5m39s) oder Djerba (4m42s). Aber es ist Totalität – der Himmel wird schwarz, die Korona erscheint, Sterne werden sichtbar. In Sousse, 60 km entfernt, passiert das alles nicht, weil dort 0,1 % Sonne übrig bleiben.
+Zwischen 3 km nördlich und 3 km südlich der Medina liegen 31 Sekunden, auf nur 6 km. In Sfax, nahe der Zentrallinie, sind es über den ganzen Grossraum gerade 8 Sekunden. Wer in Kairouan übernachtet, beobachtet deshalb am Südrand der Stadt. Wer bereit ist, 40 km nach Süden zu fahren, kommt in Bou Hajla auf 4m 41s, eine Sekunde weniger als in Houmt Souk auf Djerba. Nach Norden dagegen ist die Zone schnell zu Ende: In Sbikha, 29 km entfernt, wird es nicht mehr total.
 
-## SoFi-Score 2,39 – bescheiden, aber ehrlich
+## Kairouan oder El Jem?
 
-Der SoFi-Score (Totalitätsdauer mal Klarhimmel-Wahrscheinlichkeit) liegt bei 2,39 – aus 2 Minuten 41 Sekunden mal 89 % klarem Himmel. Das ist ein unterdurchschnittlicher Wert, aber er unterschätzt Kairouans Rolle: Die Stadt ist nicht der Ort, an den man nur für die Finsternis fliegt. Sie ist der Ort, an den man von Sousse oder Hammamet aus fährt, um die Totalität überhaupt zu erleben.
+Naheliegend ist Kairouan als Ausflug von der Küste, etwa von Sousse aus (52 km). Für die Finsternis allein ist das nicht die beste Wahl. El Jem liegt von Sousse aus nur 7 km weiter, hat aber 4m 24s Totalität statt 2m 41s, weil es tiefer in der Zone liegt. Die Rechnung dazu steht auf der [Sousse-Seite](/sonnenfinsternis/orte/sousse).
 
-Die 89 % basieren auf ERA5-Klimadaten (1995–2024). Die mittlere Bewölkung liegt bei 7,7 % – etwas mehr als an der Küste (Sfax 5,4 %, Djerba 4 %), weil Kairouan im Landesinneren liegt, wo die Thermik gelegentlich Quellwolken bildet. Im August ist der Himmel trotzdem fast immer klar.
+Kairouan lohnt sich, wenn die Stadt selbst der Grund für die Reise ist: Die Altstadt mit der Grossen Moschee ist UNESCO-Welterbe. Dann gilt die Regel von oben, und der Südrand bringt eine Viertelminute mehr als die Medina.
 
-## Anreise: Kein Flughafen, aber kurze Wege
+Beim Wetter liegt Kairouan im Mittelfeld meiner Liste: 89 % klarer Himmel, Rang 10 von 34 Totalitätsorten. Sfax (93 %) und Djerba (96 %) an der Küste haben bessere Werte. Beim SoFi-Score liegt Kairouan mit 2,39 auf Rang 30, vor allem wegen der kurzen Totalität.
 
-Kairouan hat keinen Flughafen und keinen Bahnanschluss. Die Stadt liegt rund 60 km südwestlich von Sousse im Landesinneren, auf einem flachen Plateau auf 60 Metern Höhe.
+## Anreise
 
-Die nächsten Flughäfen:
+Kairouan hat keinen Flughafen. Am nächsten liegen Enfidha (54 km Luftlinie, easyJet ab Basel-Mulhouse und Genf) und Monastir (60 km, zahlreiche Verbindungen nach Deutschland, saisonal Wien, Salzburg und Bern). Tunis liegt 131 km entfernt.
 
-**Monastir (MIR), rund 80 km:** Nouvelair ab Berlin, Düsseldorf, Frankfurt, Hannover (je wöchentlich). Tunisair ab Hamburg. Die Fahrt nach Kairouan dauert rund eine Stunde.
+## Meine Einschätzung
 
-**Enfidha-Hammamet (NBE), rund 90 km:** EasyJet ab Basel und Genf. Fahrzeit rund eine Stunde.
+Kairouan ist der Totalitätsort für Leute, die die Stadt sehen wollen. Nur wegen der Finsternis würde ich nicht hierher reisen. Wer hier ist, beobachtet im Süden der Stadt oder fährt nach Bou Hajla. Wer von der Küste kommt und nur die Totalität will, fährt nach El Jem.
 
-**Tunis (TUN), rund 160 km:** Tunisair ganzjährig ab Frankfurt, Genf, Wien. Rund 2 Stunden Fahrt; alternativ Bus oder Louage (Sammeltaxi).
+Weiter: [Sousse](/sonnenfinsternis/orte/sousse), [Sfax](/sonnenfinsternis/orte/sfax), [Djerba](/sonnenfinsternis/orte/djerba), [alle Orte nach SoFi-Score](/sonnenfinsternis/orte) und [wie ich rechne](/sonnenfinsternis/methodik).
 
-Für die meisten DACH-Reisenden ist Kairouan ein Tagesausflug von der Küste: Hotel in Sousse, Hammamet oder Port El Kantaoui, am Finsternismorgen früh losfahren, Totalität in Kairouan erleben, nachmittags zurück.
+**Quellen**
 
-## Vor Ort: Moscheen, Becken und eine Medina
-
-Kairouan ist kein Badeort und kein Resort. Es ist eine Kulturstadt, die ihren Charakter über Jahrhunderte bewahrt hat. Wer einen Tag hat, sieht:
-
-Die **Grosse Moschee** (Sidi-Oqba-Moschee, 7. Jh., mehrfach umgebaut) – eines der bedeutendsten islamischen Bauwerke ausserhalb des Nahen Ostens. Nicht-Muslime dürfen den Innenhof betreten, nicht den Gebetsraum. Die Säulenreihen aus antiken römischen Spolien sind ein bekanntes Motiv.
-
-Die **Aghlabiden-Becken** (9. Jh.) – zwei grosse Wasserbecken ausserhalb der Altstadt, Teil eines Aquädukt-Systems, das die Stadt mit Wasser versorgte. Rund 20 Minuten Fussweg vom Tor von Tunis.
-
-Die **Medina** – verwinkelte Gassen, Teppichhändler, Kupferschmiede. Weniger touristisch als Sousse oder Tunis, dafür ursprünglicher.
-
-Die **Moschee der Drei Türen** (866) – die Fassade mit ihren drei Bögen gilt als eines der ältesten dekorierten islamischen Bauwerke.
-
-Im August wird es in Kairouan heiss: 35–37 °C, kein Meer zur Abkühlung, kaum Schatten ausserhalb der Medina. Die Totalität um 10:09 Uhr liegt noch vor der schlimmsten Hitze – wer danach die Moschee besichtigt und am frühen Nachmittag an die Küste zurückfährt, vermeidet die heissesten Stunden.
-
-## Kairouan oder Sfax?
-
-Beide Orte sind total, aber die Unterschiede sind gross: Sfax hat 5m39s (dreimal so lang), bessere Klarhimmel-Werte (93 % vs 89 %) und liegt an der Küste. Kairouan hat 2m41s, ist heisser und hat keinen Strand. Warum also Kairouan?
-
-Weil es 60 km von Sousse entfernt liegt statt 130 km. Wer in Sousse, Hammamet oder Monastir übernachtet, ist in 45 Minuten in Kairouan und erlebt Totalität. Nach Sfax dauert es dreimal so lang. Für Küstenurlauber, die die Totalität als Tagesausflug erleben wollen, ist Kairouan die pragmatische Wahl – und die UNESCO-Altstadt macht den Ausflug auch ohne Finsternis lohnenswert.
-
-Weiter: [Sousse – Strandurlaub mit Ausflugsoption](/sonnenfinsternis/orte/sousse), [Sfax – dreimal so lang, aber weiter weg](/sonnenfinsternis/orte/sfax), [alle Orte vergleichen](/sonnenfinsternis/orte).
-
-**Quellen** (abgerufen am 11.10.2026)
-
-- [UNESCO: Kairouan](https://whc.unesco.org/en/list/499) (Welterbestatus seit 1988, Grosse Moschee, Medina)
-- [Wikivoyage: Kairouan](https://kwx.liehendr.com/content/wikivoyage_en_all_maxi_2025-02/A/Kairouan) (Aghlabiden-Becken, Moschee der Drei Türen, Bus ab Sousse ~2h, kein Bahnanschluss)
-- [Aerocorner: Monastir Airport](https://aerocorner.com/airports/mir/) (Nouvelair ab BER/DUS/FRA/HAJ, Tunisair ab HAM)
+- Totalität, Uhrzeiten, Sonnenhöhe und Abstände zur Zone: eigene Berechnung (skyfield/DE421, Pfad aus eigener Geometrie), Punkte mit `ortspunkte.py`, Koordinaten gerundet; Distanzen als Luftlinie
+- Wolken: ERA5-Reanalyse (Copernicus Climate Change Service), eigene Auswertung
+- [UNESCO: Kairouan](https://whc.unesco.org/en/list/499)
+- Flugverbindungen laut Wikipedia: [Enfidha–Hammamet](https://en.wikipedia.org/wiki/Enfidha%E2%80%93Hammamet_International_Airport) (Stand 30.11.2026), [Monastir](https://en.wikipedia.org/wiki/Monastir_Habib_Bourguiba_International_Airport) (4.9.2026). Flugpläne für August 2027 vor der Buchung prüfen.

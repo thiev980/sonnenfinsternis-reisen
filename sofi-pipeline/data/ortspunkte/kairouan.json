@@ -1,0 +1,86 @@
+[
+ {
+  "name": "Kairouan Medina",
+  "lat": 35.678,
+  "lon": 10.096,
+  "obscuration_pct": 100.0,
+  "totality_s": 161.3,
+  "totality_str": "2m 41s",
+  "sun_alt_max_deg": 55.1,
+  "km_zentrallinie": 108,
+  "km_suedgrenze": 231,
+  "km_nordgrenze": 15
+ },
+ {
+  "name": "3 km nördlich der Medina",
+  "lat": 35.705,
+  "lon": 10.095,
+  "obscuration_pct": 100.0,
+  "totality_s": 145.4,
+  "totality_str": "2m 25s",
+  "sun_alt_max_deg": 55.1,
+  "km_zentrallinie": 111,
+  "km_suedgrenze": 234,
+  "km_nordgrenze": 12
+ },
+ {
+  "name": "3 km südlich der Medina",
+  "lat": 35.65,
+  "lon": 10.1,
+  "obscuration_pct": 100.0,
+  "totality_s": 175.6,
+  "totality_str": "2m 56s",
+  "sun_alt_max_deg": 55.1,
+  "km_zentrallinie": 105,
+  "km_suedgrenze": 228,
+  "km_nordgrenze": 18
+ },
+ {
+  "name": "Chebika",
+  "lat": 35.613,
+  "lon": 9.933,
+  "obscuration_pct": 100.0,
+  "totality_s": 204.0,
+  "totality_str": "3m 24s",
+  "sun_alt_max_deg": 54.9,
+  "km_zentrallinie": 98,
+  "km_suedgrenze": 221,
+  "km_nordgrenze": 25
+ },
+ {
+  "name": "Haffouz",
+  "lat": 35.633,
+  "lon": 9.677,
+  "obscuration_pct": 100.0,
+  "totality_s": 212.0,
+  "totality_str": "3m 32s",
+  "sun_alt_max_deg": 54.6,
+  "km_zentrallinie": 96,
+  "km_suedgrenze": 219,
+  "km_nordgrenze": 27
+ },
+ {
+  "name": "Bou Hajla",
+  "lat": 35.328,
+  "lon": 10.05,
+  "obscuration_pct": 100.0,
+  "totality_s": 280.7,
+  "totality_str": "4m 41s",
+  "sun_alt_max_deg": 55.2,
+  "km_zentrallinie": 69,
+  "km_suedgrenze": 192,
+  "km_nordgrenze": 54
+ },
+ {
+  "name": "Sbikha",
+  "lat": 35.933,
+  "lon": 10.02,
+  "obscuration_pct": 99.87,
+  "totality_s": 0.0,
+  "totality_str": "0m 00s",
+  "sun_alt_max_deg": 54.9,
+  "km_zentrallinie": 134,
+  "km_suedgrenze": 257,
+  "km_nordgrenze": 11
+ }
+]
