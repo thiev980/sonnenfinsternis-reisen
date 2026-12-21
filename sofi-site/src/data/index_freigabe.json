@@ -25,6 +25,7 @@
     "fairbanks"
   ],
   "protokoll": [
-    { "datum": "2026-12-17", "notiz": "Liste erstellt (13 Überarbeitung + 6 noch indexierte Seiten unverändert). Noch nicht aktiv." }
+    { "datum": "2026-12-17", "notiz": "Liste erstellt (13 Überarbeitung + 6 noch indexierte Seiten unverändert). Noch nicht aktiv." },
+    { "datum": "2026-12-21", "notiz": "Aktiviert (Dezember-Core-Update abgeschlossen 18.12.). Live geprüft: Sitemap 40 URLs. Sitemap in GSC neu eingereicht." }
   ]
 }
