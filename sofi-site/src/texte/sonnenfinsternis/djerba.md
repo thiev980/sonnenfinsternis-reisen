@@ -1,57 +1,58 @@
 ---
-stand: Oktober 2026
+stand: Dezember 2026
+version: 2
+titel: "Sonnenfinsternis 2027 auf Djerba: 4m 42s Totalität – und der Vergleich mit Sfax"
+beschreibung: "Djerba: Totalität um 10:09 Uhr, 96 % klarer Himmel. Meine Rechnung für fünf Punkte der Insel und der Vergleich mit Sfax, Andalusien und Ägypten."
+vergleich: [sfax, tarifa, estepona, luxor, marsa-alam]
 ---
 
-## Um 10:09 Uhr wird es dunkel – und der Vormittag macht den Unterschied
+## Djerba oder Sfax?
 
-Die Totalität beginnt auf Djerba um 10:09 Uhr Ortszeit und endet um 10:14 Uhr. Die Sonne steht dann 57° hoch, Richtung Ost-Südost (Azimut 111°). Das ist hoch genug für einen freien Blick von fast jedem Standort auf der Insel, aber tief genug, dass man nicht den Nacken überstrecken muss – und kühl genug, dass der Vormittag noch erträglich ist.
+Wer Djerba für die Finsternis in Betracht zieht, sollte zuerst nach Sfax schauen. Die Stadt liegt 96 km Luftlinie weiter nördlich, und dort dauert die Totalität 5m 39s, also 57 Sekunden länger als in Houmt Souk. Beim SoFi-Score liegt Sfax mit 5,28 klar vor Djerba (4,49).
 
-Zum Vergleich: In Andalusien findet die Totalität um 10:45 Uhr statt, bei 38° Sonnenhöhe – angenehm, aber die Sonne steht deutlich tiefer und streift eher an Gebäuden vorbei. In Ägypten ist es 13:08 Uhr bei 81° – fast senkrecht über dem Kopf, in der Mittagshitze. Wer mit Kindern reist oder eine Kamera auf Stativ plant, wird den Unterschied spüren. Die Uhrzeiten stammen aus meiner eigenen Berechnung mit skyfield; der Vergleich basiert auf den Daten aller 56 Orte in meiner Liste.
+Der Grund ist die Lage im Kernschatten. Sfax liegt rund 20 km neben der Zentrallinie, Houmt Souk rund 70 km südlich davon und nur gut 50 km vor der Südgrenze der Zone. Je näher am Rand, desto kürzer die Totalität.
 
-## SoFi-Score 4,49 – besser als ganz Spanien und Marokko
+Djerba gewinnt dafür an anderer Stelle. Der Himmel ist hier zur Finsterniszeit noch etwas häufiger klar als in Sfax (96 % gegenüber 93 %). Ausserhalb Ägyptens hat kein Ort meiner Liste einen besseren Wert. Und Djerba ist ein Badeort mit saisonalen Direktflügen aus allen drei DACH-Ländern, Sfax eine Hafen- und Industriestadt. Die Frage ist also: knapp eine Minute mehr Totalität oder Strandferien mit kurzem Weg zum Beobachtungsplatz.
 
-Der SoFi-Score multipliziert die Totalitätsdauer mit der Klarhimmel-Wahrscheinlichkeit: Wie viele Minuten Totalität darf man realistisch erwarten? Djerba kommt auf 4,49 – aus 4 Minuten 42 Sekunden Totalität mal 96 % klarem Himmel.
+## Wo auf der Insel es am längsten dunkel ist
 
-Das ist mehr als jeder Ort in Spanien oder Marokko. Tarifa hat mit 4 Minuten 39 Sekunden eine vergleichbare Dauer, aber nur 67 % klaren Himmel (SoFi-Score 3,12). Estepona liegt bei 82 %, aber die Totalität dauert nur rund 3 Minuten. Die Meerenge von Gibraltar staut Wolken – der wolkigste Abschnitt zwischen Atlantik und Rotem Meer.
+Die Insel liegt ganz in der Zone, aber nicht überall gleich tief. Ich habe die Totalität für fünf Ortszentren mit derselben Methode gerechnet wie für alle anderen Orte:
 
-96 % klarer Himmel auf Djerba sind kein Marketingversprechen. Es sind 30 Jahre ERA5-Daten (1995–2024), ausgewertet für die Finsternis-Uhrzeit Ende Juli bis Anfang August. In 29 von 30 Jahren war der Himmel zur relevanten Zeit praktisch wolkenfrei. Die mittlere Bewölkung liegt bei 4 % – einer der tiefsten Werte meiner gesamten Liste.
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Punkt</th><th>Totalität</th><th>Abstand zur Zentrallinie</th></tr></thead>
+<tbody>
+<tr><td>Houmt Souk (Nordküste)</td><td><strong>4m 42s</strong></td><td>72 km</td></tr>
+<tr><td>Midoun (Hotelzone)</td><td>4m 32s</td><td>76 km</td></tr>
+<tr><td>Aghir (Hotelzone, Südosten)</td><td>4m 24s</td><td>80 km</td></tr>
+<tr><td>Guellala (Süden)</td><td>4m 04s</td><td>87 km</td></tr>
+<tr><td>Ajim (Südwesten)</td><td>3m 54s</td><td>91 km</td></tr>
+</tbody>
+</table></div>
 
-## Anreise aus dem DACH-Raum
+Zwischen Houmt Souk und Ajim liegen 48 Sekunden. Die meisten Pauschalhotels stehen in der Zone zwischen Midoun und Aghir, dort fehlen gegenüber Houmt Souk 10 bis 18 Sekunden. Wer das Maximum der Insel will, verbringt den Finsternismorgen an der Nordküste bei Houmt Souk. Die Sonnenhöhe ist überall praktisch gleich (knapp 57°).
 
-Der Flughafen Djerba-Zarzis (DJE) liegt rund 9 km südlich von Houmt Souk. Die Insel ist ein etabliertes Charterziel, und das zeigt sich im Flugplan:
+## Gegenüber Andalusien: gleiche Tageszeit, anderes Wetter
 
-**Schweiz:** Edelweiss fliegt saisonal direkt ab Zürich (Airbus A320). Im August 2027 sind laut aktuellem Flugplan zehn Verbindungen eingestellt. Dazu saisonal Helvetic Airways ab Bern und Swiss ab Genf. EasyJet fliegt ab Basel-Mulhouse. Für Reisende aus der Deutschschweiz ist der Edelweiss-Flug die unkomplizierteste Option.
+In Andalusien beginnt die Totalität zwischen 10:45 und 10:48 Uhr, auf Djerba um 10:09 Uhr. Beides ist Vormittag, beides im Hochsommer. Der Unterschied liegt im Himmel. Tarifa hat mit 4m 39s fast dieselbe Dauer wie Houmt Souk, aber nur 67 % klaren Himmel. Estepona an der Costa del Sol ist mit 82 % klarer, dafür dauert die Totalität dort nur 3m 37s.
 
-**Deutschland:** Tunisair bedient Frankfurt und München – diese Verbindungen sind im Wikipedia-Eintrag des Flughafens nicht als saisonal markiert. Nouvelair fliegt saisonal ab Berlin, Frankfurt, Hannover, Leipzig/Halle und Stuttgart. TUI fly ab Stuttgart.
+In Spanien, Gibraltar und Marokko kommt kein Ort über einen SoFi-Score von 3,38 (Tétouan). Djerba liegt mehr als eine erwartete Minute darüber. Dazu steht die Sonne hier mit knapp 57° deutlich höher als in Andalusien (rund 38°).
 
-**Österreich:** Nouvelair fliegt saisonal ab Wien.
+## Gegenüber Ägypten: länger, aber am Mittag
 
-Die Charterflug-Infrastruktur ist Djerbas grosser Vorteil gegenüber exotischeren Finsternisorten. Während man für Luxor oder Marsa Alam oft über Kairo oder Hurghada umsteigen muss, gibt es nach Djerba aus dem DACH-Raum mehr Direktverbindungen als in jeden anderen Totalitätsort ausserhalb Europas. Flugpläne ändern sich – die genannten Airlines und Strecken vor der Buchung beim Anbieter prüfen.
+Wer die längste Totalität will, kommt an Oberägypten nicht vorbei. Luxor hat 6m 20s, das sind 1m 38s mehr als Houmt Souk, bei gleich guten Wolkenchancen (96 %). Marsa Alam, Badeort am Roten Meer, hat 5m 28s, aber etwas seltener klaren Himmel (91 %).
 
-## Vor Ort: Insel mit kurzen Wegen
+Der Preis ist die Uhrzeit. In Luxor und Marsa Alam beginnt die Totalität kurz nach 13 Uhr, die Sonne steht mit rund 81° fast senkrecht. Auf Djerba ist es Vormittag.
 
-Djerba ist eine flache Insel von rund 514 km², kleiner als Berlin. Das bedeutet: Egal wo das Hotel steht, der Weg zu einem guten Beobachtungsplatz ist kurz. Die gesamte Insel liegt in der Totalitätszone, und bei 96 % Klarhimmel-Wahrscheinlichkeit ist der Standort weniger kritisch als anderswo.
+## Meine Einschätzung
 
-Die Hotelzone liegt an der Nordostküste zwischen Midoun und Aghir, rund 20–25 km vom Flughafen. Die meisten Pauschalangebote aus dem DACH-Raum landen dort. Houmt Souk selbst, das Zentrum der Insel, bietet kleinere Hotels und Fondouks (traditionelle Gasthöfe). Für die Finsternis reicht ein Strandhotel mit freiem Blick nach Osten bis Südosten – und bei 57° Sonnenhöhe hat man den auch von einer Dachterrasse.
+Djerba ist für mich die naheliegende Wahl, wenn die Finsternis Teil von Badeferien ist: sehr gute Wolkenchancen, Direktflüge, eine Totalität am Vormittag. Wer jede Sekunde Totalität will, fährt nach Sfax oder nach Oberägypten. Wer auf Djerba bleibt, beobachtet an der Nordküste.
 
-Im August wird es auf Djerba heiss: Tagestemperaturen um 34 °C, praktisch kein Regen. Die Totalität um 10:09 Uhr liegt noch vor der schlimmsten Mittagshitze, aber Sonnenschutz und ausreichend Wasser gehören zur Grundausstattung. Das Meer hat 26 °C – danach abzukühlen ist Teil des Plans.
+Zum Begriff «klarer Himmel»: Gemeint ist der Anteil der Stunden mit weniger als 25 % Bewölkung, gerechnet aus ERA5-Daten für 26. Juli bis 9. August, 9 bis 12 Uhr Ortszeit, 1995–2024. Das ist Klimatologie, keine Wettervorhersage für den 2. August 2027.
 
-## Warum Djerba unterschätzt wird
+Weiter: [Sfax](/sonnenfinsternis/orte/sfax), [Luxor](/sonnenfinsternis/orte/luxor), [alle Orte nach SoFi-Score](/sonnenfinsternis/orte), [Spanien, Marokko oder Ägypten?](/sonnenfinsternis/guides/spanien-marokko-oder-aegypten) und [wie ich rechne](/sonnenfinsternis/methodik).
 
-Die meisten deutschsprachigen Berichte zur Sonnenfinsternis 2027 nennen Spanien und Ägypten – die naheliegenden, bekannten Ziele. Djerba taucht selten auf. Das liegt nicht an den Daten, sondern an der Wahrnehmung: Tunesien ist als Finsternisziel schlicht unbekannt.
+**Quellen**
 
-Die Zahlen erzählen eine andere Geschichte. 4 Minuten 42 Sekunden bei 96 % klarem Himmel, Direktflüge aus dem ganzen DACH-Raum, eine bestehende Hotelinfrastruktur, die Tausende Badegäste pro Saison aufnimmt – und eine Uhrzeit, die für Familien und Fotografen gleichermassen funktioniert. Organisierte Eclipse-Touren nach Tunesien werden bereits angeboten, etwa über Responsible Travel und Encounters Travel.
-
-## Die Insel jenseits der Finsternis
-
-Wer ein paar Tage anhängt: Die El-Ghriba-Synagoge in Erriadh ist eine der ältesten Synagogen Nordafrikas und Pilgerziel. Borj El Kebir in Houmt Souk, eine spanische Festung aus dem 15. Jahrhundert, bietet Blick über den Hafen. Im Süden der Insel liegt Guellala, bekannt für traditionelle Töpferei. Und wer sich für römische Geschichte interessiert: Die Ruinen von Meninx – Djerbas antiker Name – zeigen Reste von Tempeln und Villen. Die Insel ist über einen 7 km langen Damm (römischen Ursprungs, 1951 neu gebaut) mit dem Festland verbunden.
-
-Weiter: [Alle Orte nach SoFi-Score vergleichen](/sonnenfinsternis/orte), [Spanien, Marokko oder Ägypten?](/sonnenfinsternis/guides/spanien-marokko-oder-aegypten) und [wie ich rechne](/sonnenfinsternis/methodik).
-
-**Quellen** (abgerufen am 11.10.2026)
-
-- [Wikipedia: Djerba–Zarzis International Airport](https://en.wikipedia.org/wiki/Djerba%E2%80%93Zarzis_International_Airport) (Airlines, Strecken, saisonal/ganzjährig)
-- [Edelweiss Flugplan Djerba](https://www.flyedelweiss.com/DE/fly/flight-information/timetable/Pages/djerba.aspx) (ZRH–DJE August 2027, 10 Verbindungen, A320)
-- [Airmundo: Djerba Airport](https://airmundo.com/en/djerba-airport/public-transport/) (Distanz Houmt Souk 9 km)
-- [Wikivoyage: Djerba](https://de.wikivoyage.org/wiki/Djerba) (Inselgrösse, El Ghriba, Borj El Kebir, Guellala, Meninx, Damm)
-- [beste-reisezeit.org: Djerba](https://www.beste-reisezeit.org/pages/afrika/tunesien/djerba.php) (August-Klima: 34 °C, kein Regen, 26 °C Wasser)
+- Totalität, Uhrzeiten, Sonnenhöhe und Abstände zur Zone: eigene Berechnung (skyfield/DE421, Pfad aus eigener Geometrie), Punkte auf der Insel mit `ortspunkte.py`, Koordinaten der Ortszentren gerundet
+- Wolken: ERA5-Reanalyse (Copernicus Climate Change Service), eigene Auswertung
+- Flugverbindungen: [Wikipedia: Djerba–Zarzis International Airport](https://en.wikipedia.org/wiki/Djerba%E2%80%93Zarzis_International_Airport) (Stand 2.11.2026; saisonal Edelweiss ab Zürich, Helvetic ab Bern, Swiss ab Genf, easyJet und Nouvelair ab Basel-Mulhouse, Nouvelair ab Berlin, Frankfurt, Hannover, Leipzig/Halle, Stuttgart und Wien, TUI fly ab Stuttgart; Tunisair ab Frankfurt und München). Flugpläne für August 2027 vor der Buchung prüfen.

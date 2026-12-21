@@ -1,0 +1,122 @@
+[
+ {
+  "name": "Sousse",
+  "lat": 35.826,
+  "lon": 10.637,
+  "obscuration_pct": 99.88,
+  "totality_s": 0.0,
+  "totality_str": "0m 00s",
+  "sun_alt_max_deg": 55.6,
+  "km_zentrallinie": 135,
+  "km_suedgrenze": 257,
+  "km_nordgrenze": 11
+ },
+ {
+  "name": "Port El Kantaoui",
+  "lat": 35.892,
+  "lon": 10.598,
+  "obscuration_pct": 99.76,
+  "totality_s": 0.0,
+  "totality_str": "0m 00s",
+  "sun_alt_max_deg": 55.5,
+  "km_zentrallinie": 141,
+  "km_suedgrenze": 264,
+  "km_nordgrenze": 18
+ },
+ {
+  "name": "Monastir",
+  "lat": 35.778,
+  "lon": 10.826,
+  "obscuration_pct": 99.9,
+  "totality_s": 0.0,
+  "totality_str": "0m 00s",
+  "sun_alt_max_deg": 55.8,
+  "km_zentrallinie": 133,
+  "km_suedgrenze": 256,
+  "km_nordgrenze": 10
+ },
+ {
+  "name": "Msaken",
+  "lat": 35.733,
+  "lon": 10.583,
+  "obscuration_pct": 100.0,
+  "totality_s": 0.0,
+  "totality_str": "0m 00s",
+  "sun_alt_max_deg": 55.6,
+  "km_zentrallinie": 123,
+  "km_suedgrenze": 246,
+  "km_nordgrenze": 0
+ },
+ {
+  "name": "Moknine",
+  "lat": 35.633,
+  "lon": 10.9,
+  "obscuration_pct": 100.0,
+  "totality_s": 92.7,
+  "totality_str": "1m 33s",
+  "sun_alt_max_deg": 56.0,
+  "km_zentrallinie": 119,
+  "km_suedgrenze": 242,
+  "km_nordgrenze": 4
+ },
+ {
+  "name": "Kairouan",
+  "lat": 35.678,
+  "lon": 10.096,
+  "obscuration_pct": 100.0,
+  "totality_s": 161.3,
+  "totality_str": "2m 41s",
+  "sun_alt_max_deg": 55.1,
+  "km_zentrallinie": 108,
+  "km_suedgrenze": 231,
+  "km_nordgrenze": 15
+ },
+ {
+  "name": "Mahdia",
+  "lat": 35.504,
+  "lon": 11.062,
+  "obscuration_pct": 100.0,
+  "totality_s": 165.6,
+  "totality_str": "2m 46s",
+  "sun_alt_max_deg": 56.2,
+  "km_zentrallinie": 108,
+  "km_suedgrenze": 231,
+  "km_nordgrenze": 15
+ },
+ {
+  "name": "Ksour Essef",
+  "lat": 35.418,
+  "lon": 10.997,
+  "obscuration_pct": 100.0,
+  "totality_s": 210.1,
+  "totality_str": "3m 30s",
+  "sun_alt_max_deg": 56.2,
+  "km_zentrallinie": 98,
+  "km_suedgrenze": 221,
+  "km_nordgrenze": 26
+ },
+ {
+  "name": "El Jem",
+  "lat": 35.296,
+  "lon": 10.707,
+  "obscuration_pct": 100.0,
+  "totality_s": 263.6,
+  "totality_str": "4m 24s",
+  "sun_alt_max_deg": 55.9,
+  "km_zentrallinie": 79,
+  "km_suedgrenze": 202,
+  "km_nordgrenze": 45
+ },
+ {
+  "name": "Sfax",
+  "lat": 34.74,
+  "lon": 10.76,
+  "obscuration_pct": 100.0,
+  "totality_s": 339.3,
+  "totality_str": "5m 39s",
+  "sun_alt_max_deg": 56.2,
+  "km_zentrallinie": 20,
+  "km_suedgrenze": 143,
+  "km_nordgrenze": 104
+ }
+]

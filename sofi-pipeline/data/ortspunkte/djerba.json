@@ -1,0 +1,57 @@
+[
+ {
+  "name": "Houmt Souk",
+  "lat": 33.876,
+  "lon": 10.857,
+  "totality_s": 281.6,
+  "totality_str": "4m 42s",
+  "sun_alt_max_deg": 56.7,
+  "km_zentrallinie": 72,
+  "km_suedgrenze": 52,
+  "km_nordgrenze": 195
+ },
+ {
+  "name": "Midoun",
+  "lat": 33.808,
+  "lon": 10.992,
+  "totality_s": 272.3,
+  "totality_str": "4m 32s",
+  "sun_alt_max_deg": 56.8,
+  "km_zentrallinie": 76,
+  "km_suedgrenze": 47,
+  "km_nordgrenze": 200
+ },
+ {
+  "name": "Aghir",
+  "lat": 33.766,
+  "lon": 11.04,
+  "totality_s": 264.4,
+  "totality_str": "4m 24s",
+  "sun_alt_max_deg": 56.9,
+  "km_zentrallinie": 80,
+  "km_suedgrenze": 44,
+  "km_nordgrenze": 203
+ },
+ {
+  "name": "Guellala",
+  "lat": 33.729,
+  "lon": 10.866,
+  "totality_s": 244.4,
+  "totality_str": "4m 04s",
+  "sun_alt_max_deg": 56.7,
+  "km_zentrallinie": 87,
+  "km_suedgrenze": 36,
+  "km_nordgrenze": 211
+ },
+ {
+  "name": "Ajim",
+  "lat": 33.719,
+  "lon": 10.749,
+  "totality_s": 234.0,
+  "totality_str": "3m 54s",
+  "sun_alt_max_deg": 56.6,
+  "km_zentrallinie": 91,
+  "km_suedgrenze": 33,
+  "km_nordgrenze": 214
+ }
+]

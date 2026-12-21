@@ -3,6 +3,7 @@ import Base from '../../../layouts/Base.astro';
 import orte from '../../../data/orte.json';
 import { zahl, score } from '../../../lib/format.js';
 import Stay22Karte from '../../../components/Stay22Karte.astro';
+import Vergleichstabelle from '../../../components/Vergleichstabelle.astro';
 import { headerBild } from '../../../lib/bilder';
 import Headerbild from '../../../components/Headerbild.astro';
 import { ortRobots } from '../../../lib/indexierung';
@@ -20,23 +21,55 @@ const totalOrte = orte.filter((o) => o.is_total).sort((a, b) => b.totality_s - a
 const texte = import.meta.glob('../../../texte/sonnenfinsternis/*.md', { eager: true });
 const ortsText = texte[`../../../texte/sonnenfinsternis/${ort.slug}.md`];
 const OrtsText = ortsText?.Content;
-const textStand = ortsText?.frontmatter?.stand;
+const fm = ortsText?.frontmatter ?? {};
+const textStand = fm.stand;
 
-// Nachbarn: gleiche Region (Land), nach Dauer sortiert, ohne den Ort selbst
-const nachbarn = orte
-  .filter((o) => o.country === ort.country && o.slug !== ort.slug)
-  .slice(0, 6);
+// Plan B: von Hand überarbeitete Seiten setzen im Frontmatter `version: 2`.
+// Nur dann greifen die Änderungen unten (kein FAQ/Event-Schema, Vergleichstabelle,
+// SoFi-Rang, sortierte Nachbarn, optionale Titel). Alle anderen Seiten bleiben
+// unverändert (Gruppe B ist indexiert und soll nicht angefasst werden).
+const v2 = fm.version === 2;
+
+// Rang nach SoFi-Score unter den Totalitätsorten (1 = bester Erwartungswert)
+const sofiRang = ort.is_total
+  ? [...totalOrte].sort((a, b) => b.sofi_score - a.sofi_score).findIndex((o) => o.slug === ort.slug) + 1
+  : null;
+
+// Vergleichsorte aus dem Frontmatter (`vergleich: [sfax, estepona, luxor]`),
+// Zahlen direkt aus orte.json, damit Text und Tabelle nicht auseinanderlaufen.
+const vergleich = v2 && Array.isArray(fm.vergleich)
+  ? [ort, ...fm.vergleich.map((s) => {
+      const o = orte.find((x) => x.slug === s);
+      if (!o) throw new Error(`vergleich: unbekannter Slug "${s}" in ${ort.slug}.md`);
+      return o;
+    })]
+  : [];
+
+// Nachbarn: gleiche Region (Land), ohne den Ort selbst.
+// v2: wirklich nach Dauer sortiert (total zuerst), Vergleichsorte nicht doppelt.
+const nachbarn = v2
+  ? orte
+      .filter((o) => o.country === ort.country && o.slug !== ort.slug && !vergleich.includes(o))
+      .sort((a, b) => (b.totality_s ?? 0) - (a.totality_s ?? 0) || b.obscuration_pct - a.obscuration_pct)
+      .slice(0, 6)
+  : orte
+      .filter((o) => o.country === ort.country && o.slug !== ort.slug)
+      .slice(0, 6);
 // Beste Alternative in der Naehe, falls der Ort nur partiell ist
+// v2: Frontmatter `alternative: <slug>` setzt sie von Hand, `alternative: keine`
+// blendet den Hinweis im Lead aus (wenn der Text die Ausflugsfrage selbst klärt).
 const alternative = ort.is_total
   ? null
+  : v2 && fm.alternative
+    ? (fm.alternative === 'keine' ? null : orte.find((o) => o.slug === fm.alternative))
   : totalOrte
       .map((o) => ({ o, d: Math.hypot(o.lat - ort.lat, o.lon - ort.lon) }))
       .sort((a, b) => a.d - b.d)[0]?.o;
 
-const titel = ort.is_total
+const titel = v2 && fm.titel ? fm.titel : ort.is_total
   ? `Sonnenfinsternis 2027 in ${ort.name}: ${ort.totality_str} Totalität – Uhrzeiten & Planung`
   : `Sonnenfinsternis 2027 in ${ort.name}: nur partiell (${zahl(ort.obscuration_pct)} %) – die Alternativen`;
-const beschreibung = ort.is_total
+const beschreibung = v2 && fm.beschreibung ? fm.beschreibung : ort.is_total
   ? `${ort.name} liegt in der Totalitätszone: ${ort.totality_str} totale Dunkelheit am 2.8.2027, Maximum um ${ort.max_local.slice(0, 5)} Uhr. Alle Kontaktzeiten, Sonnenstand und Planungs-Tipps.`
   : `${ort.name} liegt knapp ausserhalb der Totalitätszone (${zahl(ort.obscuration_pct)} % Bedeckung). Warum sich der Transfer in die Zone lohnt – und wohin.`;
 
@@ -70,7 +103,9 @@ const faq = ort.is_total
 const startDate = ort.c1_utc ? `2027-08-02T${ort.c1_utc}+00:00` : '2027-08-02';
 const endDate = ort.c4_utc ? `2027-08-02T${ort.c4_utc}+00:00` : '2027-08-02';
 
-const schema = [
+// v2: kein Event-Schema (eine Finsternis ist kein Ticket-Event) und keine FAQ,
+// die nur die Zeitentabelle wiederholt.
+const schema = v2 ? [] : [
   {
     '@context': 'https://schema.org',
     '@type': 'Event',
@@ -109,7 +144,9 @@ const schema = [
     <p class="untertitel">
       {ort.country} · 2. August 2027 ·
       {ort.is_total
-        ? <span class="badge-total">TOTAL · {ort.totality_str} · Rang {ort.duration_rank} von 34</span>
+        ? (v2
+            ? <span class="badge-total">TOTAL · {ort.totality_str} · SoFi-Score {score(ort.sofi_score)} (Rang {sofiRang} von {totalOrte.length})</span>
+            : <span class="badge-total">TOTAL · {ort.totality_str} · Rang {ort.duration_rank} von 34</span>)
         : <span class="badge-partiell">nur partiell · {zahl(ort.obscuration_pct)} % Bedeckung</span>}
     </p>
     <Headerbild bild={bild} alt={`${ort.name}, ${ort.country}`} />
@@ -119,7 +156,7 @@ const schema = [
         <p class="lead">
           {ort.name} liegt in der Totalitätszone: Um <strong>{ort.c2_local.slice(0, 5)} Uhr</strong>
           {' '}Ortszeit verschwindet die Sonne für <strong>{ort.totality_str}</strong> vollständig
-          hinter dem Mond – Korona, Planeten und ein 360°-Dämmerungshorizont inklusive.
+          hinter dem Mond{v2 ? '.' : ' – Korona, Planeten und ein 360°-Dämmerungshorizont inklusive.'}
         </p>
         <h2>Alle Zeiten für {ort.name} (Ortszeit)</h2>
         <div class="datenblock"><table class="daten">
@@ -143,8 +180,9 @@ const schema = [
       <>
         <p class="lead">
           Ehrliche Antwort vorweg: In {ort.name} wird die Finsternis <strong>nicht total</strong>.
-          Die Sonne wird zu {zahl(ort.obscuration_pct)} % bedeckt – viel, aber der entscheidende
-          Unterschied fehlt: Es wird nicht dunkel, die Korona bleibt unsichtbar.
+          Die Sonne wird zu {zahl(ort.obscuration_pct)} % bedeckt{v2
+            ? ', die Korona bleibt unsichtbar.'
+            : ' – viel, aber der entscheidende Unterschied fehlt: Es wird nicht dunkel, die Korona bleibt unsichtbar.'}
           {alternative && (
             <>
               {' '}Die gute Nachricht: <a href={`/sonnenfinsternis/orte/${alternative.slug}`}>{alternative.name}</a>
@@ -165,6 +203,10 @@ const schema = [
       </>
     )}
 
+
+    {vergleich.length > 1 && (
+      <Vergleichstabelle orte={vergleich} titel={fm.vergleich_titel ?? `${ort.name} im Vergleich`} />
+    )}
 
     {OrtsText && (
       <section class="ortstext">
@@ -227,15 +269,17 @@ const schema = [
       </section>
     )}
 
-    <section style="margin-top:28px">
-      <h2>Häufige Fragen</h2>
-      {faq.map((q) => (
-        <details>
-          <summary>{q.f}</summary>
-          <p>{q.a}</p>
-        </details>
-      ))}
-    </section>
+    {!v2 && (
+      <section style="margin-top:28px">
+        <h2>Häufige Fragen</h2>
+        {faq.map((q) => (
+          <details>
+            <summary>{q.f}</summary>
+            <p>{q.a}</p>
+          </details>
+        ))}
+      </section>
+    )}
 
     <p class="quelle">
       Zeiten aus eigener Berechnung (skyfield / JPL-Ephemeride DE421), auf ±wenige Sekunden
