@@ -1,6 +1,6 @@
 {
   "_kommentar": "Plan B (17.12.2026): Nur die hier gelisteten Ortsseiten sind indexierbar. Alle anderen Ortsseiten bekommen <meta name=robots content='noindex, follow'> und fehlen in der Sitemap. Solange 'aktiv' false ist, ändert sich nichts. Wieder öffnen: Slug in die Liste aufnehmen (wenige pro Woche) und Datum in 'protokoll' festhalten.",
-  "aktiv": false,
+  "aktiv": true,
   "sonnenfinsternis": [
     "djerba",
     "marsa-alam",
