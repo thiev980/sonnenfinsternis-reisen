@@ -31,7 +31,7 @@ Naheliegend ist Kairouan als Ausflug von der Küste, etwa von Sousse aus (52 km)
 
 Kairouan lohnt sich, wenn die Stadt selbst der Grund für die Reise ist: Die Altstadt mit der Grossen Moschee ist UNESCO-Welterbe. Dann gilt die Regel von oben, und der Südrand bringt eine Viertelminute mehr als die Medina.
 
-Beim Wetter liegt Kairouan im Mittelfeld meiner Liste: 89 % klarer Himmel, Rang 10 von 34 Totalitätsorten. Sfax (93 %) und Djerba (96 %) an der Küste haben bessere Werte. Beim SoFi-Score liegt Kairouan mit 2,39 auf Rang 30, vor allem wegen der kurzen Totalität.
+Beim Wetter steht Kairouan gut da: 89 % klarer Himmel, Rang 10 von 34 Totalitätsorten. Sfax (93 %) und Djerba (96 %) an der Küste haben bessere Werte. Beim SoFi-Score liegt Kairouan mit 2,39 auf Rang 30, vor allem wegen der kurzen Totalität.
 
 ## Anreise
 
