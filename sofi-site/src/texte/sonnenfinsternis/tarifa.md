@@ -1,52 +1,71 @@
 ---
-stand: Oktober 2026
+stand: Dezember 2026
+version: 2
+titel: "Sonnenfinsternis 2027 in Tarifa: 4m 39s – und wann sich Ausweichen lohnt"
+beschreibung: "Tarifa: Totalität um 10:45 Uhr, aber nur 67 % klarer Himmel. Meine Rechnung für sieben Ausweichziele: Was der Ortswechsel bei Wolken an Totalität kostet."
+vergleich: [algeciras, gibraltar, estepona, cadiz, djerba]
 ---
 
-## Der südlichste Punkt Europas – und das Wolkenproblem
+## Bleiben oder ausweichen?
 
-Tarifa liegt am südlichsten Punkt des europäischen Festlands, 14 km von der marokkanischen Küste entfernt. Die Totalität beginnt hier um 10:45 Uhr Ortszeit und dauert 4 Minuten 39 Sekunden – auf dem Papier eine der längsten in Europa. Die Sonne steht mit 38° relativ tief im Osten (Azimut 95°), was einen weiten Blick über die Meerenge ermöglicht, aber auch bedeutet: Gebäude oder Hügel im Osten können stören.
+Tarifa hat mit 4m 39s die längste Totalität aller Orte auf dem spanischen Festland, die ich gerechnet habe. Beim Himmel ist es umgekehrt: 67 % sind der tiefste Wert unter allen Totalitätsorten in Spanien und Marokko auf meiner Liste. Wer hier beobachten will, sollte deshalb vorher wissen, wohin er bei Wolken fährt und was ihn das kostet:
 
-Das Problem ist das Wetter. 67 % Klarhimmel-Wahrscheinlichkeit klingt nach zwei Dritteln Chance – ist aber der schlechteste Wert meiner gesamten westlichen Region. Die Meerenge von Gibraltar ist der wolkigste Abschnitt zwischen Atlantik und Rotem Meer. Die Ursache ist der Levante: ein Ostwind, der im Sommer tagelang anhält und feuchte Luft gegen die Berge beidseits der Meerenge drückt. Die Wolkenbank, die sich am Felsen von Gibraltar bildet, ist ein bekanntes Phänomen – Kitesurfer kennen sie, Astronomen fürchten sie.
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Ziel</th><th>Luftlinie ab Tarifa</th><th>Totalität</th><th>klarer Himmel</th></tr></thead>
+<tbody>
+<tr><td><strong>Tarifa</strong></td><td>–</td><td><strong>4m&nbsp;39s</strong></td><td><strong>67 %</strong></td></tr>
+<tr><td>Algeciras</td><td>19 km</td><td>4m&nbsp;26s</td><td>73 %</td></tr>
+<tr><td>Zahara de los Atunes</td><td>25 km</td><td>4m&nbsp;24s</td><td>72 %</td></tr>
+<tr><td>Gibraltar</td><td>27 km</td><td>4m&nbsp;27s</td><td>75 %</td></tr>
+<tr><td>Jimena de la Frontera (Hinterland)</td><td>49 km</td><td>3m&nbsp;33s</td><td>–</td></tr>
+<tr><td>Medina Sidonia (Hinterland)</td><td>57 km</td><td>3m&nbsp;21s</td><td>–</td></tr>
+<tr><td>Estepona</td><td>62 km</td><td>3m&nbsp;37s</td><td>82 %</td></tr>
+<tr><td>Cádiz</td><td>84 km</td><td>2m&nbsp;53s</td><td>79 %</td></tr>
+</tbody>
+</table></div>
 
-Eclipsophile.com, eine Referenzseite für Finsternis-Klimatologie, bestätigt das Bild: Tarifa gehört zu den Orten an der Südküste mit rund 74 % «Sonne sichtbar»-Tagen, während Cádiz auf 88 % kommt. Die Empfehlung dort: Bei Levante ins Landesinnere ausweichen.
+Ein kurzer Ortswechsel kostet also fast nichts, Algeciras und Gibraltar liegen nur gut zehn Sekunden hinter Tarifa. Der Weg nach Estepona oder ins Hinterland kostet dagegen eine Minute und mehr.
 
-## SoFi-Score 3,13 – viel Dauer, zu viel Wolkenrisiko
+Für Estepona lässt sich daraus eine Schwelle rechnen. Die Totalität dauert dort 78 % so lange wie in Tarifa. Der Wechsel lohnt sich also erst, wenn die Chance auf klaren Himmel in Tarifa auf weniger als 78 % der Chance in Estepona fällt. Sagt die Prognose für Estepona zum Beispiel 90 % voraus, liegt die Grenze für Tarifa bei rund 70 %. Im langjährigen Mittel liegt Tarifa beim SoFi-Score knapp vorn, mit 3,13 gegenüber 2,97.
 
-Der SoFi-Score multipliziert Totalitätsdauer mit Klarhimmel-Wahrscheinlichkeit. Tarifa kommt auf 3,13 – aus 4 Minuten 39 Sekunden mal 67 %. Zum Vergleich: Djerba hat bei fast gleicher Dauer (4m42s) einen Score von 4,49, weil dort 96 % klarer Himmel herrschen. Estepona, 80 km östlich, hat zwar kürzere Totalität (3m37s), aber 82 % klaren Himmel.
+Eine Einschränkung zu den Wolkenwerten: Das ERA5-Raster ist rund 28 km grob. Die Unterschiede zwischen Tarifa, Algeciras, Zahara und Gibraltar sind deshalb nur ein Hinweis. Für das Hinterland habe ich keine eigenen Ortswerte.
 
-Das heisst nicht, dass Tarifa ausfällt. 67 % sind besser als ein Münzwurf, und der Levante weht nicht immer. Aber wer die Reise primär für die Finsternis plant, sollte wissen: Statistisch ist es in Tarifa wolkiger als in fast jedem anderen Totalitätsort der Region.
+## Der Levante als Vorwarnung
 
-## Anreise aus dem DACH-Raum
+An der Meerenge prägt der Levante, der Ostwind, den Sommer. Laut einer Studie von 1992 weht er von Mai bis August im Schnitt an 16 Tagen pro Monat. Für die Planung wichtiger ist seine Ausdauer: Hat er einmal eingesetzt, hält er mit über 75 % Wahrscheinlichkeit rund drei Tage an. Weht er am 31. Juli, muss man auch am 2. August mit ihm rechnen.
 
-Tarifa hat keinen eigenen Flughafen. Die drei nächsten Optionen:
+Levante heisst nicht automatisch bedeckt. Er staut aber feuchte Meeresluft an der Küste von Gibraltar, und am Felsen bildet sich dann eine Wolkenfahne. Gerade bei Ostwind ist Gibraltar deshalb nicht das naheliegende Ausweichziel, auch wenn der Mittelwert in der Tabelle besser aussieht. Die Finsternis-Klimatologen von Eclipsophile raten an der spanischen Atlantikküste, bei Wolken ins Landesinnere zu fahren. Meine Tabelle zeigt den Preis dafür: In Jimena und Medina Sidonia fehlt gegenüber Tarifa mehr als eine Minute.
 
-**Gibraltar (GIB):** Rund 20 km östlich, aber die Grenzabfertigung kann unberechenbar sein, und die Flugverbindungen aus dem DACH-Raum sind begrenzt. EasyJet fliegt saisonal ab London; ein Umstieg ist nötig.
+## An der Küste ist der Platz fast egal
 
-**Jerez de la Frontera (XRY):** Rund 100 km nördlich. Ryanair fliegt ab Frankfurt-Hahn und Weeze, Vueling ab verschiedenen Hubs. Die Verbindungen aus dem DACH-Raum sind überschaubar; die meisten Routen laufen über Madrid oder Barcelona.
+Bei klarem Himmel muss man in Tarifa nicht lange nach dem besten Platz suchen. Auf der Isla de Tarifa sind es 4m 40s, am Strand Los Lances 4m 36s, in Valdevaqueros 4m 33s und in Bolonia 4m 30s. Wichtiger ist der freie Blick nach Osten. Die Sonne steht beim Maximum 38° hoch, enge Gassen in der Altstadt sind also ungeeignet.
 
-**Málaga (AGP):** Rund 140 km östlich, aber der mit Abstand am besten angebundene Flughafen. Ganzjährig Direktflüge mit Lufthansa (Frankfurt, München), Swiss (Zürich, Genf), Austrian (Wien), Eurowings (Köln, Düsseldorf, Hamburg, Hannover, Stuttgart), Ryanair (Berlin, Wien, Nürnberg und weitere) und easyJet (Basel, Berlin, Genf). Die Fahrt nach Tarifa dauert rund 1,5 Stunden über die AP-7 und A-381.
+## Tarifa oder Djerba?
 
-Málaga ist für die meisten DACH-Reisenden die praktischste Wahl. Wer ohnehin an der Costa del Sol übernachtet, kann am Finsternismorgen nach Tarifa fahren – aber 140 km bei unklarem Wetter sind riskant. Die Alternative: Von Málaga aus nach Estepona fahren (80 km) und dort bleiben, wo der Himmel statistisch besser ist.
+Djerba hat mit 4m 42s praktisch dieselbe Dauer, aber 96 % klaren Himmel statt 67 %. Beim SoFi-Score steht es 4,49 zu 3,13. Auch auf Djerba fällt die Totalität auf den Vormittag, um 10:09 Uhr. Rein nach Zahlen ist das keine knappe Entscheidung.
 
-## Vor Ort: Wind, Strand und eine Burg
+Für Tarifa sprechen die Anreise innerhalb Europas und die Möglichkeit, mit dem Auto auf das Wetter zu reagieren.
 
-Tarifa ist eine Kleinstadt mit rund 18 000 Einwohnern und einer grossen Kitesurfing-Szene. Die Playa de los Lances, rund acht Kilometer lang, ist der Hauptstrand und breit genug für einen Beobachtungsplatz – aber der allgegenwärtige Wind ist Anfang August eher die Regel als die Ausnahme. Wer eine Kamera aufstellt, braucht solide Stativbeschwerung.
+## Anreise
 
-Die Altstadt (Casco Antiguo) und das Castillo de Guzmán el Bueno bieten Aussichtspunkte über die Meerenge. Von der Festung sieht man an klaren Tagen die marokkanische Küste. Fähren nach Tanger fahren ab dem Hafen in rund 35 Minuten – eine Kombination aus Finsternis in Tarifa und einem Tag in Marokko ist denkbar, aber die Totalität findet in beiden Ländern praktisch gleichzeitig statt.
+Tarifa hat keinen Flughafen. Zwei kommen für Reisende aus dem DACH-Raum vor allem in Frage:
 
-Im August ist es in Tarifa heiss (um 30 °C), aber der ständige Wind macht die Hitze erträglicher als an der übrigen Costa del Sol. Die Totalität um 10:45 Uhr liegt vor der Mittagshitze.
+- **Jerez**, 91 km Luftlinie: saisonal Edelweiss ab Zürich, dazu Condor, Discover, Eurowings, Marabu und TUI fly ab mehreren deutschen Flughäfen.
+- **Málaga**, 123 km Luftlinie: die grössere Auswahl, unter anderem Swiss ab Zürich und Genf, easyJet ab Basel-Mulhouse, Austrian ab Wien sowie Lufthansa ab Frankfurt und München.
 
-## Der ehrliche Rat
+## Meine Einschätzung
 
-Tarifa hat Charisma: der südlichste Punkt Europas, Afrika in Sichtweite, eine Sonnenfinsternis über der Meerenge – das ist eine Kulisse, die kein anderer Ort bieten kann. Aber wenn mir jemand sagt «ich will die Finsternis sicher sehen», empfehle ich Estepona oder Djerba vor Tarifa. Die Daten sind eindeutig, und eine Reise nur für die Finsternis verdient den bestmöglichen Himmel.
+Tarifa ist eine gute Basis für Leute mit Auto, die sich erst am Vorabend festlegen. Ich würde ab dem 31. Juli auf Wind und Prognose achten, bei guter Aussicht bleiben und sonst noch am Vorabend losfahren statt am Finsternismorgen. Wer ohne Auto kommt oder nur wegen der Finsternis reist, ist auf Djerba besser dran.
 
-Wer aber ohnehin Andalusien erkunden will und das Wolkenrisiko als Teil des Abenteuers sieht: Tarifa ist ein fantastischer Ort.
+Zum Begriff «klarer Himmel»: Gemeint ist der Anteil der Stunden mit weniger als 25 % Bewölkung, gerechnet aus ERA5-Daten für 26. Juli bis 9. August, 10 bis 13 Uhr Ortszeit, 1995–2024. Das ist Klimatologie, keine Wettervorhersage für den 2. August 2027.
 
-Weiter: [Estepona – mehr Sicherheit, weniger Wind](/sonnenfinsternis/orte/estepona), [alle Orte nach SoFi-Score](/sonnenfinsternis/orte) und [wie ich rechne](/sonnenfinsternis/methodik).
+Weiter: [Estepona](/sonnenfinsternis/orte/estepona), [Cádiz](/sonnenfinsternis/orte/cadiz), [Djerba](/sonnenfinsternis/orte/djerba), [alle Orte nach SoFi-Score](/sonnenfinsternis/orte), [Spanien, Marokko oder Ägypten?](/sonnenfinsternis/guides/spanien-marokko-oder-aegypten) und [wie ich rechne](/sonnenfinsternis/methodik).
 
-**Quellen** (abgerufen am 11.10.2026)
+**Quellen**
 
-- [Eclipsophile: Total Solar Eclipse 2027](https://eclipsophile.com/?p=4226) (Wolkenklimatologie Strait of Gibraltar, Levante, 74 % Tarifa vs 88 % Cádiz)
-- [Wikipedia: Málaga Airport](https://en.wikipedia.org/wiki/M%C3%A1laga_Airport) (DACH-Airlines und -Strecken, 8 km SW von Málaga)
-- [twtravel: Tarifa Sehenswürdigkeiten](https://www.twtravel.de/spanien/tarifa-sehenswuerdigkeiten.html) (Castillo de Guzmán, Playa de los Lances, Casco Antiguo)
-- [Transfeero: Málaga–Estepona](https://www.transfeero.com/de/malaga-flughafentransfer-agp/transfer-vom-flughafen-malaga-nach-estepona/) (Distanz 81 km)
+- Totalität, Uhrzeiten und Sonnenhöhe: eigene Berechnung (skyfield/DE421), Punkte mit `ortspunkte.py`, Koordinaten gerundet; Distanzen als Luftlinie
+- Wolken: ERA5-Reanalyse (Copernicus Climate Change Service), eigene Auswertung
+- Levante, Häufigkeit: [J. Alonso Fernández, «La situación de Levante en el Estrecho», 1992](https://revistas.ucm.es/index.php/AGUC/article/download/AGUC9292110177A/31727/32889)
+- Levante, Dauer: [A. Román Lozano, «Tarifa y el viento de levante», Aljaranda 68, 2008](https://dialnet.unirioja.es/descarga/articulo/2575295.pdf)
+- Levante und Wolken, Ausweichen ins Landesinnere: [Eclipsophile: Total Solar Eclipse 2027](https://eclipsophile.com/?p=4226) (Stand August 2025)
+- Flugverbindungen laut Wikipedia: [Jerez](https://en.wikipedia.org/wiki/Jerez_Airport) und [Málaga](https://en.wikipedia.org/wiki/M%C3%A1laga_Airport) (Stand 21.12.2026). Flugpläne für August 2027 vor der Buchung prüfen.
