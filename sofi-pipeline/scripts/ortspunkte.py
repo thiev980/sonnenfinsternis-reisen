@@ -53,6 +53,19 @@ PUNKTE = {
         ("El Jem", 35.296, 10.707),
         ("Sfax", 34.740, 10.760),
     ],
+    # Marsa Alam: Hotelküste von Nord nach Süd. Koordinaten: Wikipedia /
+    # Wikivoyage, Abu Dabbab laut marsaalam.com, Shams Alam (Wadi Gimal) genähert.
+    "marsa-alam": [
+        ("El Quseir", 26.104, 34.281),
+        ("Coraya Bay", 25.601, 34.608),
+        ("Flughafen Marsa Alam", 25.557, 34.584),
+        ("Port Ghalib", 25.534, 34.637),
+        ("Abu Dabbab", 25.338, 34.740),
+        ("Marsa Alam Ort", 25.063, 34.890),
+        ("Shams Alam (Wadi Gimal)", 24.690, 35.080),
+        ("Hamata", 24.279, 35.379),
+        ("Wadi Lahmy", 24.238, 35.413),
+    ],
 }
 
 

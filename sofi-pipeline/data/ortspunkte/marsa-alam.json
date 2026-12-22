@@ -1,0 +1,110 @@
+[
+ {
+  "name": "El Quseir",
+  "lat": 26.104,
+  "lon": 34.281,
+  "obscuration_pct": 100.0,
+  "totality_s": 138.3,
+  "totality_str": "2m 18s",
+  "sun_alt_max_deg": 80.6,
+  "km_zentrallinie": 120,
+  "km_suedgrenze": 248,
+  "km_nordgrenze": 9
+ },
+ {
+  "name": "Coraya Bay",
+  "lat": 25.601,
+  "lon": 34.608,
+  "obscuration_pct": 100.0,
+  "totality_s": 255.5,
+  "totality_str": "4m 16s",
+  "sun_alt_max_deg": 80.7,
+  "km_zentrallinie": 96,
+  "km_suedgrenze": 223,
+  "km_nordgrenze": 33
+ },
+ {
+  "name": "Flughafen Marsa Alam",
+  "lat": 25.557,
+  "lon": 34.584,
+  "obscuration_pct": 100.0,
+  "totality_s": 271.9,
+  "totality_str": "4m 32s",
+  "sun_alt_max_deg": 80.7,
+  "km_zentrallinie": 90,
+  "km_suedgrenze": 218,
+  "km_nordgrenze": 39
+ },
+ {
+  "name": "Port Ghalib",
+  "lat": 25.534,
+  "lon": 34.637,
+  "obscuration_pct": 100.0,
+  "totality_s": 268.4,
+  "totality_str": "4m 28s",
+  "sun_alt_max_deg": 80.7,
+  "km_zentrallinie": 92,
+  "km_suedgrenze": 219,
+  "km_nordgrenze": 38
+ },
+ {
+  "name": "Abu Dabbab",
+  "lat": 25.338,
+  "lon": 34.74,
+  "obscuration_pct": 100.0,
+  "totality_s": 297.3,
+  "totality_str": "4m 57s",
+  "sun_alt_max_deg": 80.8,
+  "km_zentrallinie": 81,
+  "km_suedgrenze": 208,
+  "km_nordgrenze": 49
+ },
+ {
+  "name": "Marsa Alam Ort",
+  "lat": 25.063,
+  "lon": 34.89,
+  "obscuration_pct": 100.0,
+  "totality_s": 327.6,
+  "totality_str": "5m 28s",
+  "sun_alt_max_deg": 80.8,
+  "km_zentrallinie": 65,
+  "km_suedgrenze": 194,
+  "km_nordgrenze": 63
+ },
+ {
+  "name": "Shams Alam (Wadi Gimal)",
+  "lat": 24.69,
+  "lon": 35.08,
+  "obscuration_pct": 100.0,
+  "totality_s": 356.9,
+  "totality_str": "5m 57s",
+  "sun_alt_max_deg": 80.8,
+  "km_zentrallinie": 45,
+  "km_suedgrenze": 173,
+  "km_nordgrenze": 85
+ },
+ {
+  "name": "Hamata",
+  "lat": 24.279,
+  "lon": 35.379,
+  "obscuration_pct": 100.0,
+  "totality_s": 371.5,
+  "totality_str": "6m 12s",
+  "sun_alt_max_deg": 80.7,
+  "km_zentrallinie": 27,
+  "km_suedgrenze": 156,
+  "km_nordgrenze": 102
+ },
+ {
+  "name": "Wadi Lahmy",
+  "lat": 24.238,
+  "lon": 35.413,
+  "obscuration_pct": 100.0,
+  "totality_s": 372.4,
+  "totality_str": "6m 12s",
+  "sun_alt_max_deg": 80.7,
+  "km_zentrallinie": 26,
+  "km_suedgrenze": 154,
+  "km_nordgrenze": 104
+ }
+]
