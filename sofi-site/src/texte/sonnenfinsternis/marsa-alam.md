@@ -1,54 +1,73 @@
 ---
-stand: Oktober 2026
+stand: Dezember 2026
+version: 2
+titel: "Sonnenfinsternis 2027 in Marsa Alam: 5m 28s – aber nicht in jedem Hotel"
+beschreibung: "Marsa Alam ist eine lange Hotelküste. Meine Rechnung für acht Abschnitte: 4m 28s in Port Ghalib, 5m 28s im Ort, 6m 12s in Hamata – und wie sich die Wolken ändern."
+vergleich: [luxor, djerba, sfax, safaga, hurghada]
 ---
 
-## 13:08 Uhr, 81° Sonnenhöhe – Totalität in der Mittagshitze
+## Welcher Küstenabschnitt?
 
-Die Totalität beginnt in Marsa Alam um 13:08 Uhr Ortszeit und dauert 5 Minuten 28 Sekunden. Das ist Rang 9 aller 56 Orte in meiner Liste – nur wenige Orte in Oberägypten und dem Sudan sind länger. Die Sonne steht mit 81° fast senkrecht über dem Kopf (Azimut 219°, also leicht südwestlich). Das heisst: Freier Blick von praktisch überall, kein Gebäude kann stören. Aber es heisst auch: 36 °C Lufttemperatur, 47 % Luftfeuchtigkeit, und die Sonne brennt seit Stunden.
+Die 5m 28s oben gelten für den Ort Marsa Alam. Unter demselben Namen werden aber auch Hotels verkauft, die 60 km weiter nördlich stehen, etwa in Port Ghalib oder an der Coraya Bay. Dort ist die Totalität rund eine Minute kürzer, weil die Küste nach Norden aus der Zone herausläuft. Ich habe acht Abschnitte gerechnet, von Norden nach Süden:
 
-Wer mit Teleobjektiv fotografiert, braucht ein Stativ, das fast senkrecht zeigt – und Schatten für sich selbst. Wer einfach nur staunen will, legt den Kopf in den Nacken. Der Vergleich mit Djerba (10:09 Uhr, 57°) oder Tarifa (10:45 Uhr, 38°) zeigt: Die europäischen und tunesischen Orte sind ergonomisch angenehmer. Marsa Alam punktet anders – mit Dauer und Wettersicherheit.
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Abschnitt</th><th>Luftlinie ab Ort</th><th>Totalität</th><th>klarer Himmel (ca.)</th></tr></thead>
+<tbody>
+<tr><td>El Quseir</td><td>131 km</td><td>2m 18s</td><td>96 %</td></tr>
+<tr><td>Coraya Bay</td><td>66 km</td><td>4m 16s</td><td>94 %</td></tr>
+<tr><td>Port Ghalib</td><td>58 km</td><td>4m 28s</td><td>94 %</td></tr>
+<tr><td>Abu Dabbab</td><td>34 km</td><td>4m 57s</td><td>93 %</td></tr>
+<tr><td><strong>Marsa Alam (Ort)</strong></td><td>–</td><td><strong>5m 28s</strong></td><td><strong>91 %</strong></td></tr>
+<tr><td>Shams Alam (Wadi Gimal)</td><td>46 km</td><td>5m 57s</td><td>89 %</td></tr>
+<tr><td>Hamata</td><td>100 km</td><td>6m 12s</td><td>88 %</td></tr>
+<tr><td>Wadi Lahmy</td><td>106 km</td><td>6m 12s</td><td>88 %</td></tr>
+</tbody>
+</table></div>
 
-## SoFi-Score 4,98 – der höchste Wert eines Badeorts
+Vor der Buchung lohnt sich deshalb ein Blick auf die genaue Lage. Als Faustregel hilft der Flughafen: Er liegt bei Port Ghalib, nicht beim Ort. Ein kurzer Transfer bedeutet hier also weniger Totalität.
 
-Der SoFi-Score multipliziert Totalitätsdauer mit Klarhimmel-Wahrscheinlichkeit. Marsa Alam kommt auf 4,98 – aus 5 Minuten 28 Sekunden mal 91 % klarem Himmel. Das ist der höchste Score aller Badeorte in meiner Liste.
+## Nach Süden: länger, aber etwas mehr Wolken
 
-Noch höhere Werte erreichen nur Orte tief in der ägyptischen Wüste oder im Sudan, die kaum touristische Infrastruktur haben. Marsa Alam ist der einzige grosse Badeort, der innerhalb der Totalitätszone liegt und gleichzeitig über 5 Minuten Totalität bietet. Zum Vergleich: Djerba hat 4,49 (kürzer, aber auch sehr klar), Tarifa 3,13 (lang, aber wolkig).
+Südlich des Orts geht es weiter aufwärts. Shams Alam bringt 29 Sekunden mehr als Marsa Alam, Hamata 44 Sekunden. Gleichzeitig nimmt die Chance auf klaren Himmel ab, von rund 94 % in Port Ghalib auf rund 88 % in Hamata.
 
-Die 91 % basieren auf 30 Jahren ERA5-Klimadaten (1995–2024), ausgewertet für Ende Juli bis Anfang August zur Finsternis-Uhrzeit. Die mittlere Bewölkung liegt bei 5,7 % – in den meisten Jahren ist der Himmel über der Wüstenküste praktisch wolkenfrei.
+Beides zusammen gerechnet, liegt der Süden noch leicht vorn. Der grössere Teil des Gewinns ist aber schon bei Shams Alam erreicht, danach heben sich zusätzliche Sekunden und zusätzliche Wolken fast auf. Nur wegen der Finsternis bis Hamata zu fahren, bringt also wenig.
 
-## Anreise aus dem DACH-Raum
+Die Wolkenwerte für die Abschnitte sind Näherungen. Für den Ort Marsa Alam habe ich einen eigenen Wert, für die übrigen Punkte habe ich zwischen den Feldern meines Wolkenrasters (0,5 Grad) interpoliert.
 
-Der Flughafen Marsa Alam (RMF) liegt rund 60 km nördlich des Stadtzentrums, direkt an der Küstenstrasse. Die DACH-Anbindung ist überraschend gut für einen Ort, der vielen als abgelegen gilt:
+## Marsa Alam oder Luxor?
 
-**Schweiz:** Air Cairo fliegt ab Zürich. Edelweiss bedient die Strecke ebenfalls – ein direkter Charterflug, wie er auch nach Djerba und Hurghada geht. EasyJet fliegt saisonal ab Genf.
+Luxor liegt 236 km Luftlinie entfernt im Niltal und hat die besseren Zahlen: 6m 20s Totalität, 96 % klarer Himmel und einen SoFi-Score von 6,09 gegenüber 4,98. An der Tageszeit ändert sich nichts, in beiden Orten beginnt die Totalität kurz nach 13 Uhr.
 
-**Deutschland:** Air Cairo ab Frankfurt, München, Düsseldorf, Köln/Bonn, Hannover und Stuttgart. TUI fly saisonal ab Düsseldorf, Frankfurt und München. Corendon Airlines ab Köln/Bonn (neu ab November 2026). Eurowings saisonal ab Düsseldorf und Salzburg.
+Für Marsa Alam spricht das Meer. Unter den Badeorten meiner Liste hat keiner einen höheren SoFi-Score, Djerba folgt mit 4,49. Hurghada und Safaga liegen an derselben Küste, aber ausserhalb der Zone. Dort wird es nicht total.
 
-**Österreich:** Air Cairo ab Wien. Eurowings saisonal ab Salzburg (auch für Österreicher erreichbar).
+## Sonne fast im Zenit
 
-Die meisten Verbindungen sind saisonal (November bis April), aber viele Airlines erweitern ihr Sommerprogramm für die Hochsaison. Ob im August 2027 alle genannten Strecken aktiv sind, ist Stand Oktober 2026 nicht garantiert – Flugpläne vor der Buchung prüfen. Die Charterflug-Erfahrung Ägyptens mit dem DACH-Markt ist aber ein gutes Zeichen: Hurghada und Marsa Alam sind etablierte Wintersonnen-Ziele.
+Beim Maximum steht die Sonne 81° hoch. Gebäude oder Hügel sind damit kaum ein Hindernis, ein Platz mit freiem Blick nach oben genügt. Dafür fällt die ganze Finsternis in die Mittagshitze: Sie beginnt um 11:46 Uhr und endet um 14:31 Uhr. Für die partiellen Phasen braucht es Schatten in Reichweite. Wer das vermeiden will, ist mit Djerba besser bedient, dort beginnt die Totalität um 10:09 Uhr bei 57° Sonnenhöhe.
 
-## Vor Ort: Riffküste und Wüste
+## Anreise
 
-Marsa Alam ist kein gewachsener Ort, sondern eine Hotelküste: Resort-Anlagen reihen sich entlang der Küstenstrasse, dazwischen Wüste. Das klingt nüchtern, hat aber einen Vorteil: Die Hotels sind auf Pauschalreisende eingestellt, die Infrastruktur funktioniert, und die meisten Resorts haben eigene Hausriffe.
+Der Flughafen Marsa Alam (RMF) liegt rund 60 km nördlich des Orts und hat Verbindungen aus allen drei DACH-Ländern:
 
-Das Rote Meer bei Marsa Alam gehört zu den besten Tauch- und Schnorchelgebieten Ägyptens. Abu Dabbab, rund 30 km nördlich, ist einer der wenigen Orte weltweit, an denen man regelmässig Dugongs (Seekühe) und Meeresschildkröten beim Schnorcheln trifft. Port Ghalib, 60 km nördlich, bietet eine Marina und etwas mehr Stadtleben als die Resortküste.
+- **Schweiz:** Edelweiss und Air Cairo ab Zürich, easyJet saisonal ab Genf.
+- **Deutschland:** Air Cairo ab Düsseldorf, Frankfurt, Hannover, Köln/Bonn, München und Stuttgart, dazu weitere Airlines, zum Teil saisonal.
+- **Österreich:** Air Cairo ab Wien, Eurowings saisonal ab Salzburg.
 
-Im Landesinneren liegt der Wadi-el-Gemal-Nationalpark, rund 50 km südlich – Wüste, Wadis und ein Küstenabschnitt, der zu den unberührtesten Ägyptens gehört. Für eine Finsternisreise mit ein paar Tagen Verlängerung bietet sich die Kombination Riff und Wüste an.
+Ob eine Strecke auch im August 2027 geflogen wird, geht daraus nicht hervor.
 
-Im August ist Marsa Alam heiss und trocken: 36 °C Tageshöchsttemperatur, 29 °C Wassertemperatur, praktisch kein Regen. Die Luftfeuchtigkeit ist mit 47 % moderat für einen Küstenort. Abends kühlt es auf rund 27 °C ab.
+Wer am Finsternistag an der Küste weiterfährt, bleibt auf der Küstenstrasse. Das Auswärtige Amt rät von Ausflügen abseits gesicherter Orte und Strassenverbindungen ab (Stand 19.12.2026).
 
-## Die Hitze ehrlich einordnen
+## Meine Einschätzung
 
-5 Minuten 28 Sekunden Totalität bei 91 % klarem Himmel – das ist auf dem Papier das beste Angebot der ganzen Region. Aber die Bedingungen sind anspruchsvoll. 36 °C um 13 Uhr, die Sonne fast senkrecht, keine Brise wie in Tarifa. Wer den ganzen Kontaktablauf beobachten will (erster Kontakt bis vierter Kontakt: rund 2,5 Stunden), braucht einen schattigen Beobachtungsplatz. Die Poolterrasse eines Resorts mit freiem Blick nach oben ist vermutlich der komfortabelste Standort.
+Wer Badeferien und eine lange Totalität verbinden will, ist an dieser Küste richtig. Ich würde im Ort selbst oder südlich davon buchen, bis etwa Shams Alam. Wer schon ein Hotel in Port Ghalib oder an der Coraya Bay hat, sieht die Totalität auch dort. Für die zusätzliche Minute fährt man am Vormittag bis Marsa Alam, mit genügend Reserve vor 13:08 Uhr. Wer nur die Finsternis im Blick hat, wählt Luxor.
 
-Für Familien mit kleinen Kindern oder ältere Reisende, die Hitze schlecht vertragen, ist Djerba (10:09 Uhr, 34 °C) oder ein spanischer Ort (10:45 Uhr, 30 °C) die angenehmere Wahl. Marsa Alam ist der Ort für Reisende, die maximale Dauer und maximale Wettersicherheit wollen – und die Mittagshitze in Kauf nehmen.
+Zum Begriff «klarer Himmel»: Gemeint ist der Anteil der Stunden mit weniger als 25 % Bewölkung, gerechnet aus ERA5-Daten für 26. Juli bis 9. August, 11 bis 14 Uhr Ortszeit, 1995–2024. Das ist Klimatologie, keine Wettervorhersage für den 2. August 2027.
 
-Weiter: [Djerba – fast so lang, aber um 10 Uhr morgens](/sonnenfinsternis/orte/djerba), [alle Orte nach SoFi-Score](/sonnenfinsternis/orte) und [wie ich rechne](/sonnenfinsternis/methodik).
+Weiter: [Luxor](/sonnenfinsternis/orte/luxor), [Djerba](/sonnenfinsternis/orte/djerba), [Reicht Hurghada?](/sonnenfinsternis/guides/reicht-hurghada), [alle Orte nach SoFi-Score](/sonnenfinsternis/orte) und [wie ich rechne](/sonnenfinsternis/methodik).
 
-**Quellen** (abgerufen am 11.10.2026)
+**Quellen**
 
-- [Wikipedia: Marsa Alam International Airport](https://en.wikipedia.org/wiki/Marsa_Alam_International_Airport) (Airlines, Strecken, Distanz 60 km, Air Cairo / Edelweiss / Corendon etc.)
-- [beste-reisezeit.org: Marsa Alam](https://www.beste-reisezeit.org/pages/afrika/aegypten/marsa-alam.php) (August-Klima: 36 °C, 29 °C Wasser, 47 % Luftfeuchtigkeit, 0 mm Regen)
-- [Wikivoyage: Marsa Alam](https://en.wikivoyage.org/wiki/Marsa_Alam) (Abu Dabbab, Port Ghalib, Wadi el Gemal NP)
-- [Eclipsophile: Total Solar Eclipse 2027](https://eclipsophile.com/?p=4226) (Wolkenklimatologie Rotes Meer / Ägypten)
+- Totalität, Uhrzeiten, Sonnenhöhe und Lage zur Zone: eigene Berechnung (skyfield/DE421, Pfad aus eigener Geometrie), Küstenabschnitte mit `ortspunkte.py`, Koordinaten gerundet, Shams Alam genähert; Distanzen als Luftlinie
+- Wolken: ERA5-Reanalyse (Copernicus Climate Change Service), eigene Auswertung, Küstenabschnitte interpoliert
+- Lage der Abschnitte: Wikivoyage zu [Coraya Bay](https://de.wikivoyage.org/wiki/Coraya_Bay) und [Hamata](https://de.wikivoyage.org/wiki/%E1%B8%A4am%C4%81%E1%B9%ADa)
+- Flugverbindungen: [Wikipedia: Marsa Alam International Airport](https://en.wikipedia.org/wiki/Marsa_Alam_International_Airport) (Stand 16.11.2026). Flugpläne für August 2027 vor der Buchung prüfen.
+- [Auswärtiges Amt: Ägypten, Reise- und Sicherheitshinweise](https://www.auswaertiges-amt.de/de/ReiseUndSicherheit/aegyptensicherheit/212622)

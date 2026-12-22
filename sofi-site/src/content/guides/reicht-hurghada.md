@@ -76,7 +76,7 @@ Dafür entfällt das grösste Risiko des Tagesausflugs: dass irgendetwas zwische
 
 ## Was ich empfehlen würde
 
-Wer die Wahl noch hat und ohnehin erst bucht: **Marsa Alam**. Fünfeinhalb Minuten Totalität aus dem eigenen Hotel, ohne einen einzigen Transfer, sind mehr wert als die eine zusätzliche Minute in Luxor. An diesem Tag ist Verlässlichkeit die knappe Ressource, nicht Dauer. Hier lässt sich vergleichen, was in <a href="https://www.stay22.com/allez/roam?aid=sonnenfinsternisreis&lat=25.063&lng=34.89&checkin=2027-07-30&checkout=2027-08-04&campaign=hurghada-artikel-marsa-alam" rel="sponsored nofollow noopener" target="_blank">Marsa Alam noch frei ist*</a>.
+Wer die Wahl noch hat und ohnehin erst bucht: **Marsa Alam**. Im Ort selbst sind es fünfeinhalb Minuten Totalität, in Port Ghalib beim Flughafen [rund eine Minute weniger](/sonnenfinsternis/orte/marsa-alam). Totalität am eigenen Hotel, ohne einen einzigen Transfer, ist mir mehr wert als die zusätzliche Dauer in Luxor. An diesem Tag ist Verlässlichkeit die knappe Ressource, nicht Dauer. Hier lässt sich vergleichen, was in <a href="https://www.stay22.com/allez/roam?aid=sonnenfinsternisreis&lat=25.063&lng=34.89&checkin=2027-07-30&checkout=2027-08-04&campaign=hurghada-artikel-marsa-alam" rel="sponsored nofollow noopener" target="_blank">Marsa Alam noch frei ist*</a>.
 
 Wer schon in Hurghada gebucht hat und nicht umbuchen will oder kann: **Luxor als Tagesausflug**, verbindlich vorgebucht, mit Rückfahrt erst am Abend. Der Ort ist astronomisch der bessere, und die Grabmäler auf der Westbank sind ohnehin der Grund, warum die meisten Ägypten-Urlauber irgendwann dorthin fahren.
 
