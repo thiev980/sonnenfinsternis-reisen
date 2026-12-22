@@ -2,7 +2,7 @@
 stand: Januar 2027
 version: 2
 titel: "Nordlichter in Kiruna: November oder März? Meine Rechnung"
-beschreibung: "Der November hat in Kiruna den höchsten Index, der März den klarsten Himmel. Ab wann sich welcher Monat lohnt und welche Nächte im März 2027 am besten passen."
+beschreibung: "Der November hat in Kiruna den höchsten Index, der März im Modell den klarsten Himmel. Was Messungen dazu sagen und welche Nächte im März 2027 am besten passen."
 vergleich: [rovaniemi, saariselkae, fairbanks]
 vergleich_monat: mär
 vergleich_titel: "Kiruna im März, verglichen mit drei anderen Orten"
@@ -27,9 +27,26 @@ Deshalb habe ich dieselben Daten noch einmal anders gerechnet: Wie viele klare S
 </tbody>
 </table></div>
 
-So gerechnet liegt der März klar vorn. Der November holt ihn erst ein, wenn man mehr als 8,6 Stunden pro Nacht beobachtet. Für eine normale Reise mit ein paar Stunden draussen am Abend würde ich deshalb den März wählen.
+So gerechnet liegt der März vorn. Der November holt ihn erst ein, wenn man mehr als 8,6 Stunden pro Nacht beobachtet.
 
 Der September fehlt in der Tabelle, weil es im Monatsmittel nur 2,6 Stunden pro Nacht richtig dunkel wird.
+
+## Gegenprobe mit Messungen
+
+Meine Wolkenwerte stammen aus einem Wettermodell. Deshalb habe ich sie mit Messungen des schwedischen Wetterdienstes SMHI verglichen, mit demselben Nachtfenster und derselben Schwelle:
+
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Klarer Himmel nachts</th><th>November</th><th>Februar</th><th>März</th></tr></thead>
+<tbody>
+<tr><td>Mein Modell für Kiruna</td><td>15 %</td><td>15 %</td><td>25 %</td></tr>
+<tr><td>Nikkaluokta, 50 km westlich (2004–2025)</td><td>32 %</td><td>35 %</td><td><strong>41 %</strong></td></tr>
+<tr><td>Flughafen Kiruna (1965–1992)</td><td>21 %</td><td><strong>26 %</strong></td><td>22 %</td></tr>
+</tbody>
+</table></div>
+
+Beide Messreihen sehen den März vor dem November, am Flughafen allerdings nur knapp. Dort war der Februar am klarsten. Der Vorsprung des März ist also wohl kleiner, als mein Modell sagt, und der Februar schneidet in der Messung besser ab als in meiner Tabelle.
+
+Direkt vergleichbar sind die Zeilen nicht: In Nikkaluokta misst ein Sensor, der dünne hohe Wolken leicht übersieht. Am Flughafen haben bis 1993 Menschen beobachtet, und die Daten sind über dreissig Jahre alt.
 
 ## März 2027: lieber die erste Hälfte
 
@@ -58,7 +75,7 @@ Auch die Stärke der Nordlichter steckt nicht im Index. Hier spricht ebenfalls e
 
 ## Bei Wolken nach Abisko?
 
-Abisko liegt 81 km Luftlinie nordwestlich von Kiruna und ist für sein «Blue Hole» bekannt, ein Wolkenloch im Regenschatten der Berge. Meine Daten können den Effekt weder bestätigen noch widerlegen, weil das Wettermodell dafür zu grob ist. Vor der Fahrt würde ich deshalb nicht auf Mittelwerte schauen, sondern auf die Live-Kameras: Das Institut für Weltraumphysik (IRF) betreibt eine Himmelskamera in Kiruna, die Aurora Sky Station eine in Abisko. Mehr dazu auf der [Seite zu Abisko](/nordlichter/orte/abisko).
+Abisko liegt 81 km Luftlinie nordwestlich von Kiruna und ist für sein «Blue Hole» bekannt, ein Wolkenloch im Regenschatten der Berge. Die Messungen zeigen dort aber nicht mehr klare Nachtstunden als in Nikkaluokta, es sind an beiden Orten 27 % von Oktober bis März. Vor der Fahrt würde ich deshalb nicht auf Mittelwerte schauen, sondern auf die Live-Kameras: Das Institut für Weltraumphysik (IRF) betreibt eine Himmelskamera in Kiruna, die Aurora Sky Station eine in Abisko. Mehr dazu auf der [Seite zu Abisko](/nordlichter/orte/abisko).
 
 ## Beobachten in Kiruna
 
@@ -70,7 +87,7 @@ Auch die Flüge sprechen für den Spätwinter. Eurowings fliegt laut Kiruna Lapl
 
 ## Meine Einschätzung
 
-Für eine Reise von einigen Tagen würde ich in Kiruna die erste Märzhälfte wählen. Der November ist nur dann besser, wenn du wirklich die ganze Nacht auf Nordlichter warten willst. Zwischen Kiruna und Rovaniemi entscheidet im März nicht der Himmel, die Werte liegen mit 25 und 26 % praktisch gleichauf. Deutlich klarer ist es in Fairbanks, dafür ist die Anreise viel länger.
+Für eine Reise von einigen Tagen würde ich in Kiruna die erste Märzhälfte wählen, mit dem Februar als fast gleichwertiger Alternative. Der November ist nach meinem Modell nur dann besser, wenn du wirklich die ganze Nacht auf Nordlichter warten willst. Zwischen Kiruna und Rovaniemi entscheidet im März nicht der Himmel, die Werte liegen mit 25 und 26 % praktisch gleichauf. Deutlich klarer ist es in Fairbanks, dafür ist die Anreise viel länger.
 
 Weiter: [Abisko](/nordlichter/orte/abisko), [Rovaniemi](/nordlichter/orte/rovaniemi), [Saariselkä](/nordlichter/orte/saariselkae), [alle Orte im Vergleich](/nordlichter/orte) und [wie ich rechne](/nordlichter/methodik).
 
@@ -78,6 +95,7 @@ Weiter: [Abisko](/nordlichter/orte/abisko), [Rovaniemi](/nordlichter/orte/rovani
 
 - Dunkelheit und Mondphasen: eigene Berechnung (skyfield/DE421)
 - Wolken: ERA5-Reanalyse 1995–2024 (Copernicus Climate Change Service), eigene Auswertung
+- Gemessene Bewölkung: [SMHI Open Data](https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/16.html) (Stationen Nikkaluokta A, Kiruna flygplats und Abisko Aut), eigene Auswertung; Abisko und Nikkaluokta im Vergleich für die Winter 2020/21 bis 2025/26
 - Aktivste Uhrzeit, Beobachtungsorte, Live-Kameras: [Kiruna Lapland: Northern Lights in Kiruna](https://kirunalapland.se/en/?p=2645)
 - Flüge: [Kiruna Lapland: Flights to Kiruna](https://kirunalapland.se/en/?p=2660), Distanz zum Flughafen: [Wikipedia: Kiruna Airport](https://en.wikipedia.org/wiki/Kiruna_Airport)
 - Häufung um die Tagundnachtgleichen: [EarthSky: Aurora season](https://earthsky.org/sun/aurora-season-auroras-equinox-connection/)
