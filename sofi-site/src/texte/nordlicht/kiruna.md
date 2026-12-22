@@ -66,7 +66,7 @@ Kiruna Lapland, die Tourismusstelle, nennt zwei Plätze in der Stadt: das Gelän
 
 ## Anreise
 
-Auch die Flüge sprechen für den Spätwinter. Eurowings fliegt laut Kiruna Lapland von Februar bis März direkt ab Düsseldorf, SAS von Dezember bis März ab Kopenhagen. Im November führt der Weg über Stockholm-Arlanda, das SAS und Norwegian ganzjährig anfliegen, Flugzeit rund 90 Minuten. Der Flughafen liegt etwa 4 km vom neuen und 10 km vom alten Zentrum entfernt. Flugpläne ändern sich, prüf sie vor der Buchung.
+Auch die Flüge sprechen für den Spätwinter. Eurowings fliegt laut Kiruna Lapland von Februar bis März direkt ab Düsseldorf, SAS von Dezember bis März ab Kopenhagen. Im November geht es in der Regel über Stockholm-Arlanda, das SAS und Norwegian ganzjährig anfliegen, Flugzeit rund 90 Minuten. Der Flughafen liegt etwa 4 km vom neuen und 10 km vom alten Zentrum entfernt. Flugpläne ändern sich, prüf sie vor der Buchung.
 
 ## Meine Einschätzung
 
