@@ -40,7 +40,11 @@ const MONATSNAME_LANG: Record<string, string> = {
 
 function nordlichtDaten(monat: string) {
   const m = MONAT_NUM[monat];
-  const jahr = m >= 9 ? 2026 : 2027;
+  // Nächster Termin ab Build-Datum: liegt der 15. des Monats schon zurück,
+  // gilt das Folgejahr. Sonst fragt die Karte Preise für vergangene Nächte ab.
+  const heute = new Date();
+  const dieses = heute.getUTCFullYear();
+  const jahr = Date.UTC(dieses, m - 1, 15) > heute.getTime() ? dieses : dieses + 1;
   const pad = (n: number) => String(n).padStart(2, '0');
   const checkinD = new Date(Date.UTC(jahr, m - 1, 15));
   const checkoutD = new Date(Date.UTC(jahr, m - 1, 20));
