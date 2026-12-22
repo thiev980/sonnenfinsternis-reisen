@@ -1,8 +1,9 @@
 ---
 import Base from '../../../layouts/Base.astro';
 import orte from '../../../data/nordlicht_orte.json';
-import { zahl } from '../../../lib/format.js';
+import { zahl, score } from '../../../lib/format.js';
 import Stay22Karte from '../../../components/Stay22Karte.astro';
+import NordlichtVergleich from '../../../components/NordlichtVergleich.astro';
 import { headerBild } from '../../../lib/bilder';
 import Headerbild from '../../../components/Headerbild.astro';
 import { ortRobots } from '../../../lib/indexierung';
@@ -24,9 +25,40 @@ const MONATSNAME = {
 const texte = import.meta.glob('../../../texte/nordlicht/*.md', { eager: true });
 const ortsText = texte[`../../../texte/nordlicht/${ort.slug}.md`];
 const OrtsText = ortsText?.Content;
-const textStand = ortsText?.frontmatter?.stand;
+const fm = ortsText?.frontmatter ?? {};
+const textStand = fm.stand;
 
-const andereOrte = orte.filter(o => o.slug !== ort.slug)
+// Plan B: von Hand überarbeitete Seiten setzen im Frontmatter `version: 2`.
+// Nur dann greifen die Änderungen unten, alle anderen Seiten bleiben byte-gleich.
+// Optionale Felder: titel, beschreibung, vergleich: [slugs], vergleich_titel,
+// vergleich_monat und reisemonat (Kürzel wie in MONATE), einschraenkung (Text | keine).
+const v2 = fm.version === 2;
+
+const pruefeMonat = (feld) => {
+  if (!v2 || fm[feld] === undefined) return undefined;
+  if (!MONATE.includes(fm[feld])) throw new Error(`${feld}: unbekannter Monat "${fm[feld]}" in ${ort.slug}.md`);
+  return fm[feld];
+};
+const vergleichMonat = pruefeMonat('vergleich_monat');
+const reisemonat = pruefeMonat('reisemonat');
+
+const vergleich = v2 && Array.isArray(fm.vergleich)
+  ? [ort, ...fm.vergleich.map((s) => {
+      const o = orte.find((x) => x.slug === s);
+      if (!o) throw new Error(`vergleich: unbekannter Slug "${s}" in ${ort.slug}.md`);
+      return o;
+    })]
+  : [];
+
+const besterIndex = (o) => o.monate[o.bester_monat].index;
+const rang = [...orte].sort((a, b) => besterIndex(b) - besterIndex(a)).findIndex((o) => o.slug === ort.slug) + 1;
+const klarsterMonat = MONATE.reduce((a, b) => (ort.monate[b].p_clear > ort.monate[a].p_clear ? b : a));
+
+const einschraenkung = v2 && fm.einschraenkung
+  ? (fm.einschraenkung === 'keine' ? null : fm.einschraenkung)
+  : ort.einschraenkung;
+
+const andereOrte = orte.filter(o => o.slug !== ort.slug && !vergleich.includes(o))
   .sort((a, b) => b.monate[b.bester_monat].index - a.monate[a.bester_monat].index);
 
 const schema = [{
@@ -36,37 +68,45 @@ const schema = [{
   address: { '@type': 'PostalAddress', addressCountry: ort.land },
   geo: { '@type': 'GeoCoordinates', latitude: ort.lat, longitude: ort.lon },
 }];
+
+const titel = v2 && fm.titel ? fm.titel : `${ort.name}: Wann ist die beste Zeit für Nordlichter?`;
+const beschreibung = v2 && fm.beschreibung ? fm.beschreibung : `${ort.name} (${ort.land}): geomagnetische Breite, Dunkelstunden und Wolkenwahrscheinlichkeit Monat für Monat - beste Reisezeit ${MONATSNAME[ort.bester_monat]}.`;
 ---
 <Base
-  title={`${ort.name}: Wann ist die beste Zeit für Nordlichter?`}
-  description={`${ort.name} (${ort.land}): geomagnetische Breite, Dunkelstunden und Wolkenwahrscheinlichkeit Monat für Monat - beste Reisezeit ${MONATSNAME[ort.bester_monat]}.`}
+  title={titel}
+  description={beschreibung}
   schema={schema}
   bild={bild}
   robots={ortRobots('nordlicht', ort.slug)}
 >
   <article class="ortsseite">
   <p class="brotkrumen"><a href="/nordlichter/orte">Alle Orte</a> → {ort.name}</p>
-  <h1>{ort.name}</h1>
-  <p class="untertitel">{ort.land} · Geomagnetische Breite {zahl(ort.geomag_lat)}°</p>
+  <h1>{v2 ? `Nordlichter in ${ort.name}` : ort.name}</h1>
+  <p class="untertitel">{ort.land} · Geomagnetische Breite {zahl(ort.geomag_lat)}°{v2 && ` · Index ${score(besterIndex(ort))} (Rang ${rang} von ${orte.length})`}</p>
   <Headerbild bild={bild} alt={`${ort.name}, ${ort.land}`} />
 
-  <p class="lead">
+  {v2 ? <p class="lead">
+    Den höchsten Index hat in {ort.name} der <strong>{MONATSNAME[ort.bester_monat]}</strong>:
+    {' '}{zahl(ort.monate[ort.bester_monat].dunkelstunden, 1)} Stunden Dunkelheit pro Nacht,
+    {' '}{Math.round(ort.monate[ort.bester_monat].p_clear * 100)} % Chance auf klaren Himmel.
+    {klarsterMonat !== ort.bester_monat && ` Am häufigsten klar ist der Himmel aber im ${MONATSNAME[klarsterMonat]}, mit ${Math.round(ort.monate[klarsterMonat].p_clear * 100)} %.`}
+  </p> : <p class="lead">
     Beste Reisezeit nach unserer Berechnung: <strong>{MONATSNAME[ort.bester_monat]}</strong>,
     mit einem Index von {zahl(ort.monate[ort.bester_monat].index)}
     {' '}({zahl(ort.monate[ort.bester_monat].dunkelstunden)} Std. Dunkelheit pro Nacht,
     {' '}{Math.round(ort.monate[ort.bester_monat].p_clear * 100)}% Chance auf klaren Himmel).
-  </p>
+  </p>}
 
-  {ort.einschraenkung && (
+  {einschraenkung && (
     <div class="hinweisbox">
-      <strong>Einschränkung unserer Daten:</strong> {ort.einschraenkung}
+      <strong>Einschränkung {v2 ? 'meiner' : 'unserer'} Daten:</strong> {einschraenkung}
     </div>
   )}
 
   <h2>Monat für Monat</h2>
   <div class="datenblock"><table class="daten">
     <thead>
-      <tr><th>Monat</th><th>Dunkelstunden</th><th>P(klar)</th><th>Index</th></tr>
+      <tr><th>Monat</th><th>Dunkelstunden</th><th>{v2 ? 'klarer Himmel' : 'P(klar)'}</th><th>Index</th></tr>
     </thead>
     <tbody>
       {MONATE.map(m => (
@@ -80,6 +120,10 @@ const schema = [{
     </tbody>
   </table></div>
 
+  {vergleich.length > 1 && (
+    <NordlichtVergleich orte={vergleich} titel={fm.vergleich_titel ?? `${ort.name} im Vergleich`} monat={vergleichMonat} monatsname={MONATSNAME} />
+  )}
+
   {OrtsText && (
     <section class="ortstext">
       <OrtsText />
@@ -87,7 +131,7 @@ const schema = [{
     </section>
   )}
 
-  <Stay22Karte sektion="nordlicht" ort={ort} />
+  <Stay22Karte sektion="nordlicht" ort={ort} monat={reisemonat} />
 
   <section class="andere">
     <h2>Andere Orte im Vergleich</h2>

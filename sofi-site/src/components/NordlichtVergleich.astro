@@ -1,0 +1,34 @@
+---
+// Plan B: Vergleichstabelle für von Hand überarbeitete Nordlicht-Seiten (version: 2).
+// Zahlen kommen direkt aus nordlicht_orte.json; der erste Eintrag ist der Ort selbst.
+// Ohne `monat` zeigt jede Zeile den besten Monat des Ortes, mit `monat` alle Orte
+// im selben Monat. Stile bewusst inline (siehe Vergleichstabelle.astro).
+import { zahl, score } from '../lib/format.js';
+
+const { orte, titel, monat, monatsname } = Astro.props;
+const [ort] = orte;
+const m = (o) => monat ?? o.bester_monat;
+---
+<section style="margin-top:30px">
+  <h2 style="font-size:21px;margin:26px 0 12px">{titel}</h2>
+  <div class="datenblock" style="overflow-x:auto"><table class="daten" style="font-size:14.5px;min-width:520px">
+    <thead>
+      <tr style="white-space:nowrap"><th>Ort</th><th>{monat ? 'Monat' : 'bester Monat'}</th><th>Dunkelstunden</th><th>klarer Himmel</th><th>Index</th></tr>
+    </thead>
+    <tbody>
+      {orte.map((o) => (
+        <tr style={o.slug === ort.slug ? 'font-weight:600' : undefined}>
+          <td>{o.slug === ort.slug ? <strong>{o.name}</strong> : <a href={`/nordlichter/orte/${o.slug}`}>{o.name}</a>}</td>
+          <td>{monatsname[m(o)]}</td>
+          <td>{zahl(o.monate[m(o)].dunkelstunden, 1)} Std.</td>
+          <td>{Math.round(o.monate[m(o)].p_clear * 100)} %</td>
+          <td>{score(o.monate[m(o)].index)}</td>
+        </tr>
+      ))}
+    </tbody>
+  </table></div>
+  <p style="font-size:13.5px;color:var(--grau);margin-top:10px">
+    Eigene Berechnung (skyfield/DE421) und ERA5-Klimatologie 1995–2024.
+    Index = Dunkelstunden pro Nacht × Wahrscheinlichkeit für klaren Himmel.
+  </p>
+</section>

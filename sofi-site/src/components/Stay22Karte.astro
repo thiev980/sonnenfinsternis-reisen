@@ -65,17 +65,19 @@ interface Props {
   // Manuelle Uebersteuerung, hat Vorrang vor jeder automatischen Berechnung
   checkin?: string;
   checkout?: string;
+  // Nordlicht, version: 2: Reisemonat aus dem Frontmatter statt ort.bester_monat
+  monat?: string;
 }
 
-const { sektion = 'sonnenfinsternis', ort, checkin: checkinProp, checkout: checkoutProp } = Astro.props;
+const { sektion = 'sonnenfinsternis', ort, checkin: checkinProp, checkout: checkoutProp, monat } = Astro.props;
 
 let CHECKIN: string;
 let CHECKOUT: string;
 if (checkinProp && checkoutProp) {
   CHECKIN = checkinProp;
   CHECKOUT = checkoutProp;
-} else if (sektion === 'nordlicht' && ort.bester_monat) {
-  ({ checkin: CHECKIN, checkout: CHECKOUT } = nordlichtDaten(ort.bester_monat));
+} else if (sektion === 'nordlicht' && (monat ?? ort.bester_monat)) {
+  ({ checkin: CHECKIN, checkout: CHECKOUT } = nordlichtDaten((monat ?? ort.bester_monat)!));
 } else {
   CHECKIN = SOFI_CHECKIN;
   CHECKOUT = SOFI_CHECKOUT;
@@ -99,10 +101,12 @@ const src = `https://www.stay22.com/embed/gm?${params.toString()}`;
 const aktiv = AID.trim() !== '' && AID !== 'DEINE_STAY22_AID';
 
 const titel = sektion === 'nordlicht'
-  ? `Hotels und Preise für ${MONATSNAME_LANG[ort.bester_monat ?? 'dez']}`
+  ? `Hotels und Preise für ${MONATSNAME_LANG[monat ?? ort.bester_monat ?? 'dez']}`
   : 'Hotels und Preise für den 2. August 2027';
 
-const beschreibung = sektion === 'nordlicht'
+const beschreibung = sektion === 'nordlicht' && monat
+  ? `Übernachtungen in ${ort.name}, mit Beispielpreisen für ${MONATSNAME_LANG[monat]}. Die tatsächlichen Reisedaten wählst du auf der Karte frei.`
+  : sektion === 'nordlicht'
   ? `Übernachtungen in ${ort.name}, mit Beispielpreisen für ${MONATSNAME_LANG[ort.bester_monat ?? 'dez']} – nach unserer Berechnung die beste Reisezeit hier. Die tatsächlichen Reisedaten wählst du auf der Karte frei.`
   : (ort.is_total
       ? `Wer die ${ort.totality_str} Totalität in ${ort.name} sehen will, sollte früh buchen – die Zimmerkontingente in der Zone sind endlich.`
