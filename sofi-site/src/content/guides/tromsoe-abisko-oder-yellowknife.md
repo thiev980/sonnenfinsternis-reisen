@@ -65,14 +65,15 @@ gewichtet als die Chancen, trifft damit eine vernünftige Abwägung, keinen Fehl
 
 ## Zwei Orte, bei denen wir unseren eigenen Zahlen nicht ganz trauen
 
-**Abisko** gilt unter Nordlicht-Reisenden als Geheimtipp mit besonders zuverlässigem Wetter - die
-dort ansässige Aurora Sky Station misst seit 1989 einen ausgeprägten Regenschatten-Effekt der
-umliegenden Berge, der Abisko deutlich trockenere und klarere Nächte bescheren soll als dem nur
-200 km entfernten Tromsø. Unsere Berechnung zeigt in jedem Monat der Saison das Gegenteil. Unsere
-Vermutung: Die zugrundeliegenden Wetterdaten (ERA5) rechnen mit einer geglätteten Version der
-Geländeform und können einen kleinräumigen Effekt wie diesen Regenschatten strukturell
-unterschätzen - eine bekannte Schwäche von Reanalyse-Daten in Gebirgsregionen, keine Erfindung von
-uns, aber auch nicht mit einer eigenen Messung belegt.
+**Abisko** gilt unter Nordlicht-Reisenden als Geheimtipp mit besonders zuverlässigem Wetter: Es
+liegt im Regenschatten der Berge und soll deshalb klarere Nächte haben als das rund 145 km
+entfernte Tromsø. Unsere Berechnung zeigt in jedem Monat der Saison das Gegenteil - und liegt dabei
+nachweislich zu tief. Der schwedische Wetterdienst SMHI misst in Abisko seit 2019 stündlich die
+Bewölkung: In den Nächten von Oktober bis März war der Himmel in 27 % der Stunden klar, unsere
+Berechnung kommt je nach Monat nur auf 2 bis 9 %. Die zugrundeliegenden Wetterdaten (ERA5) rechnen
+mit einer geglätteten Geländeform und erfassen das Tal offenbar schlecht. Die 70 % klaren Nächte,
+die man auf manchen Reiseseiten liest, geben die Messungen aber auch nicht her. Mehr dazu auf der
+[Seite zu Abisko](/nordlichter/orte/abisko).
 
 **Akureyri** ist der umgekehrte, noch auffälligere Fall: die beste geomagnetische Lage aller elf
 Orte - besser als Fairbanks, besser als Yellowknife - landet beim Index trotzdem ganz hinten.
@@ -89,6 +90,6 @@ Mehr zu beiden Fällen, inklusive der technischen Einordnung, in der
 
 Nach reinen Wetterdaten: **Fairbanks**, mit **Yellowknife** als solidem Zweiten. Nach Aufwand und
 Anbindung: **Tromsø** oder, weniger bekannt aber datenseitig stärker, **Kiruna**. Bei Abisko:
-unseren Zahlen misstrauen und der langjährigen Vor-Ort-Erfahrung glauben. Bei Akureyri: der Zahl
+weder unserem Index noch dem Ruf blind glauben, sondern den Messungen vor Ort. Bei Akureyri: der Zahl
 glauben, so unerwartet sie auch wirkt. Alle Antworten sind richtig - nur eben auf unterschiedliche
 Fragen.

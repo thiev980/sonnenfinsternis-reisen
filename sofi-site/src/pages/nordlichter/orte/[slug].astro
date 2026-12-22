@@ -31,7 +31,8 @@ const textStand = fm.stand;
 // Plan B: von Hand überarbeitete Seiten setzen im Frontmatter `version: 2`.
 // Nur dann greifen die Änderungen unten, alle anderen Seiten bleiben byte-gleich.
 // Optionale Felder: titel, beschreibung, vergleich: [slugs], vergleich_titel,
-// vergleich_monat und reisemonat (Kürzel wie in MONATE), einschraenkung (Text | keine).
+// vergleich_monat und reisemonat (Kürzel wie in MONATE), einschraenkung (Text | keine),
+// lead (ersetzt den automatischen Einstieg).
 const v2 = fm.version === 2;
 
 const pruefeMonat = (feld) => {
@@ -85,7 +86,7 @@ const beschreibung = v2 && fm.beschreibung ? fm.beschreibung : `${ort.name} (${o
   <p class="untertitel">{ort.land} · Geomagnetische Breite {zahl(ort.geomag_lat)}°{v2 && ` · Index ${score(besterIndex(ort))} (Rang ${rang} von ${orte.length})`}</p>
   <Headerbild bild={bild} alt={`${ort.name}, ${ort.land}`} />
 
-  {v2 ? <p class="lead">
+  {v2 && fm.lead ? <p class="lead">{fm.lead}</p> : v2 ? <p class="lead">
     Den höchsten Index hat in {ort.name} der <strong>{MONATSNAME[ort.bester_monat]}</strong>:
     {' '}{zahl(ort.monate[ort.bester_monat].dunkelstunden, 1)} Stunden Dunkelheit pro Nacht,
     {' '}{Math.round(ort.monate[ort.bester_monat].p_clear * 100)} % Chance auf klaren Himmel.

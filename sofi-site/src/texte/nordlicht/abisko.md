@@ -1,44 +1,93 @@
 ---
-stand: Oktober 2026
+stand: Januar 2027
+version: 2
+titel: "Nordlichter in Abisko: Wie gut ist das «Blue Hole» wirklich?"
+beschreibung: "Sechs Winter Messdaten aus Abisko: 27 % klare Nachtstunden statt der oft genannten 70 %. Wie viele Nächte du einplanen solltest und wann sich die Reise lohnt."
+lead: "Abisko ist berühmt für seinen klaren Himmel. Gemessen sind von Oktober bis März 27 % klare Nachtstunden: viel mehr, als mein Modell zeigt, und viel weniger, als oft behauptet wird."
+einschraenkung: "Die Wolkenwerte in der Tabelle stammen aus dem Wettermodell ERA5 und sind für Abisko nachweislich viel zu tief. Damit ist auch der Index zu tief, Rang 10 sagt hier nichts aus. Die Messwerte stehen weiter unten."
+reisemonat: feb
 ---
 
-## Beste Reisezeit: der Februar liegt vorn – aber die Zahlen trügen
+## Wie gut ist das «Blue Hole» wirklich?
 
-In Abisko hat der Februar den höchsten Index (0,58), vor Januar (0,51) und März (0,45). Im Dezember liegt er bei 0,26, im November bei 0,20 und im Oktober bei 0,18. Der September fällt mit 0,13 fast weg.
+Das «Blue Hole» soll ein Wolkenloch sein, das der Regenschatten der Berge über Abisko offen hält. Mein Modell zeigt davon nichts, es macht Abisko zu einem der trübsten Orte auf meiner Liste. Auf manchen Reiseseiten steht dagegen, der Himmel sei dort in [über 70 % der Nächte](https://www.darkskiesatlas.com/guides/best-places-to-see-northern-lights) klar.
 
-Die Klarhimmel-Wahrscheinlichkeit ist auffällig tief: 2,0 % im Dezember, 4,1 % im Januar, 6,0 % im Februar und 9,1 % im März. Die mittlere Bewölkung liegt von Oktober bis Dezember über 0,90 – Werte, die Abisko zum wolkenreichsten Ort in meiner Liste machen.
+Beides lässt sich prüfen: In Abisko wird seit Juni 2019 stündlich die Bewölkung gemessen, die Daten veröffentlicht der schwedische Wetterdienst SMHI. Ich habe die sechs Winter von 2020/21 bis 2025/26 ausgewertet:
 
-**Aber:** Meine Wolkenklimatologie basiert auf ERA5, und das Modellraster bildet Abiskos dokumentierten Regenschatten-Effekt – das sogenannte «Blue Hole» – vermutlich nicht korrekt ab. Der Effekt ist kleinräumiger (10–20 km²) als die Rasterauflösung des Modells. Dazu kommt die Höhenlage der Aurora Sky Station auf rund 900 m, oberhalb tiefer Wolkenschichten, die mein Index nicht separat erfasst. Rang 10 unterschätzt Abisko also wahrscheinlich – wie stark, kann ich mit meinen Daten nicht beziffern.
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Monat</th><th>klar laut Messung</th><th>klar laut meinem Modell</th></tr></thead>
+<tbody>
+<tr><td>Oktober</td><td>22 %</td><td>2 %</td></tr>
+<tr><td>November</td><td>27 %</td><td>2 %</td></tr>
+<tr><td>Dezember</td><td>27 %</td><td>2 %</td></tr>
+<tr><td>Januar</td><td>34 %</td><td>4 %</td></tr>
+<tr><td>Februar</td><td>27 %</td><td>6 %</td></tr>
+<tr><td>März</td><td>27 %</td><td>9 %</td></tr>
+<tr><td><strong>Oktober bis März</strong></td><td><strong>27 %</strong></td><td>–</td></tr>
+</tbody>
+</table></div>
 
-## Rang 10 – der Asterisk in der Liste
+Klar ist also gut jede vierte Nachtstunde. Der hohe Wert im Januar geht auf einen einzigen aussergewöhnlich klaren Monat zurück, den Januar 2026. Ohne ihn sind es 28 %.
 
-Mit 0,58 liegt Abisko auf Rang 10 von elf Orten, vor Akureyri (0,52). Das ist der mit Abstand bekannteste Ort in meiner Liste, der am tiefsten rangiert. Swedish Lapland nennt Abisko «one of the world's best places to see the northern lights», Lonely Planet listete es 2015 als «most illuminating experience» unter den weltweit besten Licht-Erlebnissen.
+## Trocken heisst nicht klar
 
-Die geomagnetische Breite von 66,3° liegt im Mittelfeld. Das steckt nicht im Index, spielt aber bei Abiskos Ruf keine Rolle – der kommt vom Wetter vor Ort, nicht von der Magnetfeldgeometrie.
+Der Regenschatten selbst ist gut belegt. In Abisko fallen rund 300 mm Niederschlag im Jahr, nahe der norwegischen Grenze sind es etwa 900 mm. Ein trockener Ort kann aber trotzdem oft bewölkt sein, denn auch eine dünne Wolkendecke ohne Regen verdeckt das Nordlicht.
 
-Wer meinen Index als alleiniges Entscheidungskriterium nimmt, würde Abisko meiden. Das wäre falsch. Mein Index ist ein Modellwert, und hier stösst das Modell an seine Grenze. Ich lasse den Rang stehen, weil ich ihn nicht korrigieren kann, ohne die ERA5-Basis zu verlassen, und weise auf die Einschränkung hin.
+Zum Vergleich habe ich Nikkaluokta ausgewertet, ein Tal rund 50 km westlich von Kiruna. In denselben Stunden war der Himmel dort ebenfalls zu 27 % klar. Einen Vorsprung für Abisko sehe ich in diesen Daten nicht. Ob Abisko klarer ist als die norwegische Küste, kann ich damit nicht beantworten.
 
-## Lage, Licht und Anreise
+## Wie viele Nächte einplanen?
 
-Abisko ist ein kleines Dorf im Abisko-Nationalpark, rund 200 Einwohner, praktisch keine Strassenbeleuchtung. Die Dunkelheit ist einer der grössten Vorteile: Kein anderer Ort in meiner Liste hat so wenig Lichtverschmutzung.
+Für die Planung zählt weniger der Monatswert als die Frage, ob an einem der Abende der Himmel aufgeht. Ich habe deshalb gezählt, wie oft es zwischen 21 und 1 Uhr mindestens eine klare Stunde gab:
 
-Die Aurora Sky Station liegt auf dem Berg Njullá (rund 900 m). Eine Sesselliftfahrt von der STF Abisko Turiststation dauert laut Swedish Lapland etwa 20 Minuten. Oben gibt es eine Terrasse, einen Aussichtsturm, ein Café, eine Aurora-Ausstellung und ein Vier-Gänge-Restaurant (Reservation empfohlen). Die Station hat keinen Strom und kein fliessendes Wasser. Warme Overalls und Schuhe werden gestellt. Der Sessellift läuft von November bis April.
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Abende in Folge</th><th>mindestens einer mit klarer Stunde</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>43 %</td></tr>
+<tr><td>2</td><td>63 %</td></tr>
+<tr><td><strong>3</strong></td><td><strong>76 %</strong></td></tr>
+<tr><td><strong>4</strong></td><td><strong>84 %</strong></td></tr>
+<tr><td>5</td><td>89 %</td></tr>
+</tbody>
+</table></div>
 
-Lights Over Lapland erklärt den Regenschatten-Effekt so: Die Bergketten an der norwegischen Grenze «reissen ein Loch in die Wolken», und hinter diesem Windschatten entsteht über Abisko ein Mikroklima mit oft klarem Himmel. Der Effekt funktioniert wie ein Kehrwasser hinter einem Felsen in einem Fluss – ruhige Luft, während rundherum die Wolken ziehen. Riksgränsen, wenige Kilometer entfernt, hat einen der höchsten Niederschlagswerte Skandinaviens; Abisko einen der niedrigsten in Schweden. Touren fahren auch bei Bewölkung, weil ein klares Fenster sich während der Tour öffnen kann.
+Mit einer einzigen Nacht ist Abisko also eher ein Glücksspiel. Drei Nächte würde ich mindestens einplanen, vier sind besser. Die Tabelle sagt nur etwas über den Himmel, ob dann auch ein Nordlicht erscheint, hängt von der Sonnenaktivität ab.
 
-Der nächste Flughafen ist Kiruna (KRN), rund eine Stunde entfernt (Zug oder Auto). Der Zug (SJ Nattåg oder Norrtåg) hält direkt in Abisko. Von Kiruna gibt es ganzjährige Flüge nach Stockholm und saisonal Eurowings ab Düsseldorf. Flugpläne ändern sich, prüf sie vor der Planung beim Anbieter.
+## Wann reisen?
 
-## Was der Index nicht zeigt: das Zusammenspiel von Höhe und Mikroklima
+Bei den Wolken unterscheiden sich November bis März kaum. Deshalb entscheidet eher die Dunkelheit: Von November bis Mitte März ist es zwischen 21 und 1 Uhr durchgehend richtig dunkel. Danach wird es knapp, am 22. März 2027 beginnt die Dunkelheit erst um 21:54 Uhr, und es ist Vollmond. Neumond ist am 6. Februar und am 8. März 2027.
 
-Abiskos Vorteil ist nicht ein einzelner Faktor, sondern die Kombination: Regenschatten, Höhenlage (oberhalb tiefer Wolken), keine Lichtverschmutzung, Position unter dem Auroral Oval. Kein anderer Ort in meiner Liste hat eine vergleichbare lokale Wetterbegünstigung, die von einem globalen Klimamodell nicht erfasst wird. Wer Abisko und Kiruna kombiniert – Unterkunft in Kiruna, Ausflüge nach Abisko bei Wolken über der Stadt –, nutzt beide Optionen.
+## Aurora Sky Station
 
-## Kultur: Sápmi, ohne touristische Vereinnahmung
+Die Station liegt auf rund 900 m am Berg Njullá, ein Sessellift führt hinauf. Für den Winter 2026/27 gibt der Betreiber STF an:
 
-Abisko liegt in Sápmi, dem samischen Siedlungsgebiet. In den verfügbaren Quellen habe ich keine spezifische samische Nordlicht-Überlieferung gefunden, die sich eindeutig Abisko zuordnen lässt. Für die samische Perspektive verweise ich auf den Text zu Kiruna, wo ich das nordsamische Wort *guovsahas* und die kulturelle Einordnung beschreibe.
+- **Saison:** 19. Oktober 2026 bis 27. März 2027, abends von 21 bis 1 Uhr, Treffpunkt um 20:30 Uhr
+- **Preis:** ab 1295 SEK mit Lift, Führung, warmem Overall und Stiefeln, höchstens 40 Gäste pro Abend
+- **Bei starkem Wind oder extremer Kälte:** Das Programm findet unten im Tal statt, Geld zurück gibt es nicht.
+- **Stornieren:** möglich bis 7 Tage vorher
 
-Weiter: [Warum Dezember nicht automatisch die beste Zeit ist](/nordlichter/guides/warum-nicht-dezember), [der Datenvergleich der Orte](/nordlichter/guides/tromsoe-abisko-oder-yellowknife) und [wie ich rechne](/nordlichter/methodik).
+Die Plätze sind knapp, das Wetter ist aber erst kurzfristig absehbar. Den Besuch würde ich deshalb auf den ersten oder zweiten Abend legen und die übrigen Abende im Tal nutzen. Bei tiefen Wolken könnte die Station darüber liegen. Wie oft das vorkommt, weiss ich nicht, denn der Sensor steht unten auf 392 m.
 
-**Quellen** (abgerufen am 11.10.2026)
+## Anreise
 
-- [Swedish Lapland: Abisko Aurora Sky Station](https://www.swedishlapland.com/stories/abisko-aurora-sky-station-worlds-best-place-experience-northern-lights/) (Aurora Sky Station, Sessellift, Lonely Planet 2015, Saison Okt–Mär, Sessellift Nov–Apr)
-- [Lights Over Lapland: The Blue Hole of Abisko](https://lightsoverlapland.com/what-is-the-blue-hole-of-abisko-and-why-does-it-make-abisko-national-park-the-best-place-on-earth-to-see-the-northern-lights/) (Regenschatten, Mikroklima, 10–20 km², Riksgränsen-Vergleich)
+Abisko liegt an der Bahnlinie von Kiruna nach Narvik und an der Strasse E10. Züge halten in Abisko Östra und an der Turiststation. Der nächste schwedische Flughafen ist Kiruna, 81 km Luftlinie vom Ort zur Stadt. Zu den Flügen steht mehr auf der [Seite zu Kiruna](/nordlichter/orte/kiruna).
+
+## Meine Einschätzung
+
+Abisko ist ein gutes Ziel, aber keine Klarwetter-Garantie. Nach den Messungen spricht der Himmel nicht für Abisko statt Kiruna. Für Abisko sprechen die Station am Berg und die Lage im Nationalpark, für Kiruna die einfachere Anreise. Wer nur wegen des «Blue Hole» eine einzelne Nacht bucht, erwartet zu viel. Mit drei bis vier Nächten sieht die Rechnung deutlich besser aus.
+
+## Was die Messungen nicht zeigen
+
+Sechs Winter sind wenig, einzelne Monate schwanken stark. Der Sensor misst vom Boden aus und übersieht dünne hohe Wolken leicht, der wahre Wert dürfte also eher tiefer liegen. Zeiten, in denen er offensichtlich defekt war, habe ich weggelassen, auch den ganzen Winter 2019/20. «Klar» heisst weniger als 25 % Bewölkung, gezählt von 17 bis 7 Uhr. Den Index habe ich nicht angepasst, weil mir für die anderen Orte vergleichbare Messungen fehlen.
+
+Weiter: [Kiruna](/nordlichter/orte/kiruna), [Tromsø](/nordlichter/orte/tromsoe), [der Datenvergleich der Orte](/nordlichter/guides/tromsoe-abisko-oder-yellowknife) und [wie ich rechne](/nordlichter/methodik).
+
+**Quellen**
+
+- Gemessene Bewölkung: [SMHI Open Data](https://opendata-download-metobs.smhi.se/api/version/1.0/parameter/16.html) (Stationen Abisko Aut und Nikkaluokta A), eigene Auswertung
+- Modellwerte: ERA5-Reanalyse 1995–2024 (Copernicus Climate Change Service), eigene Auswertung
+- Dunkelheit und Mondphasen: eigene Berechnung (skyfield/DE421), Zeiten in MEZ
+- Niederschlag und Regenschatten: [Callaghan et al., Geophysical Research Letters, 2010](https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2009GL042064)
+- Aurora Sky Station: [STF, Night Visit](https://www.swedishtouristassociation.com/activities/abisko-stf-aurora-sky-station-night-visit/) und [Öffnungszeiten](https://www.swedishtouristassociation.com/facilities/stf-abisko-turiststation/opening-hours/)
+- Bahn und Strasse: [Wikipedia: Abisko](https://en.wikipedia.org/wiki/Abisko)
+
+Webquellen abgerufen am 22.12.2026. Preise und Zeiten vor der Buchung prüfen.
