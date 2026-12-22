@@ -1,42 +1,98 @@
 ---
-stand: Oktober 2026
+stand: Januar 2027
+version: 2
+titel: "Nordlichter in Saariselkä: Glasiglu an Weihnachten oder im März?"
+beschreibung: "16 Winter Messdaten aus Ivalo: Im März ist der Nachthimmel fast doppelt so oft klar wie im Dezember. Was das für Glasiglu, Reisedauer und Reisezeit heisst."
+einschraenkung: "Die Wolkenwerte in der Tabelle stammen aus dem Wettermodell ERA5 und sind hier zu tief. Am Flughafen Ivalo, rund 25 km nördlich, wurden im Dezember 19 % und im März 35 % klare Nachtstunden gemessen. Dass der März klarer ist, zeigen beide."
+vergleich: [rovaniemi, kiruna]
+vergleich_monat: mär
+vergleich_titel: "Saariselkä im März, verglichen mit Rovaniemi und Kiruna"
+reisemonat: mär
 ---
 
-## Beste Reisezeit: der Dezember liegt knapp vorn, der März überrascht
+## Glasiglu an Weihnachten oder im März?
 
-In Saariselkä hat der Dezember den höchsten Index (1,35), vor Januar (1,18), März (1,07) und Februar (1,01). Der Oktober folgt mit 0,98, der November mit 0,96. Im September fällt der Wert auf 0,28 – da wird es nur 2,5 Stunden pro Nacht richtig dunkel.
+Saariselkä ist bekannt für Unterkünfte mit Glasdach, und viele träumen davon an Weihnachten. Mein Index scheint das zu stützen, er setzt den Dezember auf Platz 1. Das liegt aber nur an den langen Nächten. Beim Himmel sieht es anders aus.
 
-Die Klarhimmel-Wahrscheinlichkeit zeigt ein anderes Bild als die meisten Orte in meiner Liste: Der März hat mit 22,0 % den klar besten Wert, weit vor September (12,2 %) und Februar (10,4 %). Im Dezember liegt sie bei 10,2 %, im Januar bei 9,5 %. Das erklärt, warum der März trotz deutlich kürzerer Nächte (5,0 Stunden vs. 13,2 im Dezember) noch auf einen Index von 1,07 kommt. Wer gutes Wetter sucht und mit weniger Dunkelstunden leben kann, fährt im März besser.
+In Saariselkä selbst misst keine Station die Bewölkung. Ich habe deshalb 16 Winter (2010/11 bis 2025/26) von drei Stationen des finnischen Wetterdienstes FMI ausgewertet:
 
-Die mittlere Bewölkung liegt von Oktober bis Februar zwischen 0,80 und 0,85 – Saariselkä ist wolkenreicher als Fairbanks oder Yellowknife, aber vergleichbar mit den anderen nordeuropäischen Orten in der Liste.
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Klarer Himmel nachts</th><th>Dezember</th><th>März</th></tr></thead>
+<tbody>
+<tr><td><strong>Ivalo Flughafen</strong>, 25 km nördlich</td><td>19 %</td><td><strong>35 %</strong></td></tr>
+<tr><td>Vuotso, rund 40 km südlich</td><td>16 %</td><td><strong>33 %</strong></td></tr>
+<tr><td>Rovaniemi Flughafen</td><td>19 %</td><td><strong>34 %</strong></td></tr>
+</tbody>
+</table></div>
 
-## Rang 7 – solides Mittelfeld
+Alle drei Stationen zeigen dasselbe Bild. In Ivalo war der März in 13 von 16 Wintern klarer als der Dezember. Die übrigen Monate von Oktober bis Februar liegen dort zwischen 17 und 22 %.
 
-Mit 1,35 liegt Saariselkä auf Rang 7 von elf Orten, hinter Rovaniemi (1,51) und vor Alta (0,87). Der Abstand nach oben zum Cluster Kiruna–Reykjavik–Tromsø (1,69–1,77) ist deutlich, rund 25 %. Nach unten fällt der Index auf Alta (0,87) und darunter stärker ab.
+## Wie viele Nächte einplanen?
 
-Die geomagnetische Breite von 65,2° liegt im Mittelfeld der Liste. Das steckt nicht im Index.
+Für eine Reise ist die Frage wichtiger, ob an einem der Abende der Himmel aufgeht. Ich habe für Ivalo gezählt, wie oft es zwischen 20 und 24 Uhr mindestens eine klare Stunde gab:
 
-## Lage, Licht und Anreise
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Abende in Folge</th><th>20. bis 31. Dezember</th><th>1. bis 15. März</th></tr></thead>
+<tbody>
+<tr><td>1</td><td>30 %</td><td>45 %</td></tr>
+<tr><td>2</td><td>50 %</td><td>69 %</td></tr>
+<tr><td><strong>3</strong></td><td>66 %</td><td><strong>83 %</strong></td></tr>
+<tr><td><strong>4</strong></td><td>78 %</td><td><strong>91 %</strong></td></tr>
+<tr><td>5</td><td>84 %</td><td>95 %</td></tr>
+</tbody>
+</table></div>
 
-Saariselkä ist ein kleines Feriendorf auf rund 400 m Höhe in Finnisch-Lappland, kein städtisches Zentrum. Das bedeutet wenig künstliches Licht – ein Vorteil gegenüber Tromsø oder Fairbanks. Life in Lapland nennt die Fjells Kaunispää und Kiilopää als beste Beobachtungsorte in der Nähe: offene Flächen abseits der Dorfbeleuchtung. Tourenanbieter fahren mit Schneemobilen oder Rentier­schlitten in dunklere Gebiete. Das sind Angaben von lokalen Quellen, keine eigene Lichtmessung.
+Zwei Abende Anfang März bringen also etwas mehr als drei über Weihnachten. Die Zahlen sagen nur etwas über den Himmel. Ob dann ein Nordlicht erscheint, hängt von der Sonnenaktivität ab.
 
-Der Urho-Kekkonen-Nationalpark (UKK), Finnlands zweitgrösster Nationalpark, beginnt direkt am Dorfrand. Metsähallitus, die finnische Forstverwaltung, hat dort einen Aurorapolku-Wanderweg ausgeschildert. Das Gebiet ist dünn besiedelt und hat entsprechend wenig Lichtverschmutzung.
+## Was das Glasdach bringt
 
-Der nächste Flughafen ist Ivalo (IVL), laut Wikipedia rund 25 km nördlich von Saariselkä. Finnair fliegt ganzjährig ab Helsinki, die Flugzeit beträgt rund 90 Minuten. Saisonal gibt es Direktflüge aus dem DACH-Raum: Lufthansa ab Frankfurt, Eurowings ab Düsseldorf und Edelweiss ab Zürich. Dazu kommen Austrian ab Wien, British Airways ab London und Transavia bzw. Vueling ab Paris. Alternativ fährt ein Bus von Rovaniemi in rund 4 bis 5 Stunden. Flugpläne ändern sich, prüf sie vor der Planung beim Anbieter.
+Ein Glasdach hilft gegen die Kälte und macht das Warten bequem. Gegen Wolken hilft es nicht. Wer das Budget für eine einzige Nacht im Iglu ausgibt, hat nach meiner Zählung an Weihnachten in rund sieben von zehn Fällen einen Abend ohne klare Stunde.
 
-## Was der Index nicht zeigt: Glasiglus und Kakslauttanen
+Ich würde deshalb zuerst die Zahl der Nächte festlegen, drei bis vier, und erst dann entscheiden, ob eine davon unter Glas sein soll. Über Weihnachten und Neujahr ist Saariselkä laut einem Reiseführer am vollsten und am teuersten, Hütten mit Glasdach sind oft Monate vorher ausgebucht.
 
-Saariselkä ist bekannt für Unterkünfte mit Glasdach, allen voran Kakslauttanen Arctic Resort. Man beobachtet die Aurora aus dem beheizten Bett, ohne in −25 °C draussen stehen zu müssen. Lapland.fi nennt Kakslauttanen als einen der bekanntesten Orte der Region. Das ist kein Faktor in meiner Rechnung, aber ein praktischer Vorteil für alle, die Kälteempfindlichkeit als Planungsfaktor haben.
+## März 2027: die erste Hälfte
 
-## Kultur: revontulet – das Feuer des Fuchses
+Neumond ist am 8. März. An diesem Abend ist es in Saariselkä ab 20:58 Uhr richtig dunkel, fast sieben Stunden lang. Danach geht es schnell: Am 15. März beginnt die Dunkelheit um 21:34 Uhr, am 22. März um 22:21 Uhr, und dann ist auch noch Vollmond. Am 29. März wird es kaum mehr richtig dunkel.
 
-Das finnische Wort für Nordlicht ist *revontulet*, wörtlich «Fuchsfeuer». Der Sage nach streift ein Feuerfuchs (*tulikettu*) über die Fjells Lapplands und schlägt mit seinem Schweif Funken aus dem Schnee, die als Lichter am Himmel erscheinen. Ob diese Erzählung spezifisch aus der Inari-Region stammt oder aus der allgemein finnischen Überlieferung, konnte ich in den verfügbaren Quellen nicht eindeutig bestimmen. Inari, rund 40 km nördlich von Saariselkä, gilt als Hauptort der finnischen Sámi. Das Siida – Sámi Museum und Naturzentrum – und das Sajos-Kulturzentrum bieten Zugang zur samischen Geschichte und Gegenwart der Region.
+«Richtig dunkel» heisst: Die Sonne steht mehr als 18° unter dem Horizont. Helle Nordlichter sieht man auch in der Dämmerung.
 
-Weiter: [Warum Dezember nicht automatisch die beste Zeit ist](/nordlichter/guides/warum-nicht-dezember), [der Datenvergleich der Orte](/nordlichter/guides/tromsoe-abisko-oder-yellowknife) und [wie ich rechne](/nordlichter/methodik).
+## Saariselkä oder Rovaniemi?
 
-**Quellen** (abgerufen am 11.10.2026)
+Der Himmel entscheidet das nicht. In denselben Nachtstunden von Oktober bis März war er in Ivalo zu 22 % klar und in Rovaniemi zu 21 %. Saariselkä ist ein kleines Feriendorf am Rand des Urho-Kekkonen-Nationalparks, man ist also schneller vom künstlichen Licht weg. Rovaniemi ist eine Stadt.
 
-- [Life in Lapland: Best Places to See Northern Lights in Saariselkä](https://lifeinlapland.com/travel-tips/best-saariselka-northern-lights.html) (Kaunispää, Kiilopää, Beobachtungstipps)
-- [Lapland.fi: Saariselkä – Ivalo – Inari](https://www.lapland.fi/visit-in-post/saariselka-ivalo-inari/) (3 von 5 Nächten, Kakslauttanen, Siida, Sajos, UKK-Nationalpark, Anreise)
-- [Metsähallitus: Urho Kekkonen National Park – Aurorapolku Trail](https://julkaisut.metsa.fi/en/publication/urho-kekkonen-national-park-aurorapolku-trail/) (Aurorapolku-Wanderweg)
-- [Wikipedia: Ivalo Airport](https://en.wikipedia.org/wiki/Ivalo_Airport) (Distanz, Airlines, Saisonflüge DACH)
+## Beobachten in Saariselkä
+
+Im Dorf stört die Beleuchtung. Der Reiseführer Life in Lapland empfiehlt die Fjells Kaunispää und Kiilopää mit offenem Gelände abseits der Lichter. Zu Fuss erreichbar ist der Rundweg Aurorapolku, 2,1 km ab dem Eingang zum Nationalpark. Er ist laut Metsähallitus beleuchtet, für die Beobachtung sucht man sich also besser eine dunkle Stelle. Eigene Lichtmessungen habe ich nicht.
+
+## Anreise
+
+Der Flughafen Ivalo liegt rund 25 km nördlich, mit dem Auto sind es etwa 25 Minuten. Diese Direktflüge nennt die Tourismusregion Lapland North für den Winter 2026/27:
+
+- **Zürich:** Edelweiss, 11. Dezember bis 2. April, ein- bis dreimal pro Woche
+- **Frankfurt:** Lufthansa, 5. Dezember bis 27. März, samstags
+- **Düsseldorf:** Eurowings, 5. Dezember bis 27. März, ein- bis zweimal pro Woche
+- **München:** Discover, 23. Dezember bis 24. März, mittwochs
+- **Wien:** Austrian, nur 6. bis 27. Februar, samstags
+
+Ausser ab Wien kommt man also auch in der ersten Märzhälfte direkt hin. Weil viele Strecken nur einmal pro Woche geflogen werden, bestimmt der Flugplan oft die Reisedauer. Prüf die Termine vor der Buchung.
+
+## Meine Einschätzung
+
+Für Nordlichter würde ich Saariselkä in der ersten Märzhälfte wählen und mindestens drei Nächte bleiben. Weihnachten in Lappland kann aus anderen Gründen die richtige Reise sein. Dann würde ich das Nordlicht aber als Zugabe sehen und nicht als Hauptgrund für ein teures Glasiglu.
+
+## Was die Messungen nicht zeigen
+
+Gemessen wurde an Flughäfen und in Vuotso, nicht auf den Fjells bei Saariselkä. Der Sensor übersieht dünne hohe Wolken leicht, die wahren Werte dürften also etwas tiefer liegen. In der Abendrechnung zählen auch Stunden mit, in denen es im März noch dämmert. «Klar» heisst weniger als 25 % Bewölkung, bei den Monatswerten gezählt von 17 bis 7 Uhr.
+
+Weiter: [Rovaniemi](/nordlichter/orte/rovaniemi), [Kiruna](/nordlichter/orte/kiruna), [Abisko](/nordlichter/orte/abisko), [warum Dezember nicht automatisch die beste Zeit ist](/nordlichter/guides/warum-nicht-dezember) und [wie ich rechne](/nordlichter/methodik).
+
+**Quellen**
+
+- Gemessene Bewölkung: [Finnish Meteorological Institute, Open Data](https://en.ilmatieteenlaitos.fi/open-data) (Stationen Ivalo, Vuotso und Rovaniemi Flughafen), eigene Auswertung
+- Modellwerte: ERA5-Reanalyse 1995–2024 (Copernicus Climate Change Service), eigene Auswertung
+- Dunkelheit und Mondphasen: eigene Berechnung (skyfield/DE421), Zeiten in finnischer Winterzeit
+- Weihnachtssaison und Glasdach-Hütten: [The Traveler: Saariselkä](https://www.thetraveler.org/how-to-plan-a-trip-to-saariselka-for-northern-lights-and-outdoors/)
+- Beobachtungsorte: [Life in Lapland](https://www.lifeinlapland.com/travel-tips/best-saariselka-northern-lights.html) und [Metsähallitus: Aurorapolku (PDF)](https://julkaisut.metsa.fi/assets/pdf/lp/Esitteet/ukk_aurorapolkueng.pdf)
+- Flüge und Transfer: [Lapland North](https://laplandnorth.fi/en/how-to-get-here/), Lage des Flughafens: [Wikipedia: Ivalo Airport](https://en.wikipedia.org/wiki/Ivalo_Airport)
+
+Webquellen abgerufen am 22.12.2026.
