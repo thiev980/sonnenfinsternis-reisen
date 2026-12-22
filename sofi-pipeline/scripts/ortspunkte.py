@@ -66,6 +66,24 @@ PUNKTE = {
         ("Hamata", 24.279, 35.379),
         ("Wadi Lahmy", 24.238, 35.413),
     ],
+    # Tarifa: Küste rund um den Ort und Ausweichziele bei Levante (Küste / Hinterland)
+    "tarifa": [
+        ("Isla de Tarifa", 36.000, -5.610),
+        ("Tarifa Ort", 36.014, -5.606),
+        ("Los Lances", 36.036, -5.632),
+        ("Valdevaqueros", 36.068, -5.683),
+        ("Bolonia", 36.089, -5.767),
+        ("Zahara", 36.135, -5.846),
+        ("Algeciras", 36.140, -5.456),
+        ("Gibraltar", 36.140, -5.353),
+        ("Los Barrios", 36.185, -5.492),
+        ("Castellar", 36.317, -5.453),
+        ("Jimena de la Frontera", 36.434, -5.454),
+        ("Alcalá de los Gazules", 36.462, -5.724),
+        ("Medina Sidonia", 36.457, -5.927),
+        ("Estepona", 36.428, -5.146),
+        ("Cádiz", 36.529, -6.293),
+    ],
 }
 
 
