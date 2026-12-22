@@ -1,37 +1,85 @@
 ---
-stand: Oktober 2026
+stand: Januar 2027
+version: 2
+titel: "Nordlichter in Kiruna: November oder März? Meine Rechnung"
+beschreibung: "Der November hat in Kiruna den höchsten Index, der März den klarsten Himmel. Ab wann sich welcher Monat lohnt und welche Nächte im März 2027 am besten passen."
+vergleich: [rovaniemi, saariselkae, fairbanks]
+vergleich_monat: mär
+vergleich_titel: "Kiruna im März, verglichen mit drei anderen Orten"
+reisemonat: mär
 ---
 
-## Beste Reisezeit: der November liegt knapp vorn
+## November oder März?
 
-In Kiruna hat der November den höchsten Index (1,77), dicht gefolgt vom Dezember (1,73) und Januar (1,60). Im Februar fällt er auf 1,44, im Oktober auf 1,36. Der März überrascht mit 1,31, obwohl die Nächte nur 5,2 Stunden lang sind – die Klarhimmel-Wahrscheinlichkeit steigt im März auf 25 %, mehr als das Doppelte der Wintermonate (13 bis 15 %). Die mittlere Bewölkung sinkt im März auf 0,65, in den Monaten davor liegt sie bei 0,75 bis 0,78.
+Mein Index setzt den November auf Platz 1 und den März nur auf Platz 6 von sieben Monaten. Er multipliziert aber alle dunklen Stunden einer Nacht mit der Chance auf klaren Himmel. Im November sind das fast zwölf Stunden, und so lange steht kaum jemand draussen.
 
-Die Unterschiede von November bis Januar sind klein, unter 10 %. Wer aus anderen Gründen im Dezember oder Januar reist, verliert nach meiner Rechnung wenig. Deutlich abgeschlagen ist der September mit 2,6 Dunkelstunden und einem Index von 0,45. Kiruna Lapland nennt September, Oktober und März als Monate mit oft starken Displays; in meiner Rechnung liegen Oktober und März bei 1,36 bzw. 1,31, die Werte stützen das also teilweise.
+Deshalb habe ich dieselben Daten noch einmal anders gerechnet: Wie viele klare Stunden sind pro Nacht zu erwarten, wenn man vier Stunden lang schaut?
 
-## Rang 3 – Cluster mit Reykjavik und Tromsø
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Monat</th><th>klarer Himmel</th><th>klare Stunden bei 4 Std. pro Nacht</th><th>Index (ganze Nacht)</th></tr></thead>
+<tbody>
+<tr><td>Oktober</td><td>16 %</td><td>0,64</td><td>1,36</td></tr>
+<tr><td>November</td><td>15 %</td><td>0,61</td><td><strong>1,77</strong></td></tr>
+<tr><td>Dezember</td><td>13 %</td><td>0,52</td><td>1,73</td></tr>
+<tr><td>Januar</td><td>13 %</td><td>0,52</td><td>1,60</td></tr>
+<tr><td>Februar</td><td>15 %</td><td>0,59</td><td>1,44</td></tr>
+<tr><td><strong>März</strong></td><td><strong>25 %</strong></td><td><strong>1,01</strong></td><td>1,31</td></tr>
+</tbody>
+</table></div>
 
-Mit 1,77 liegt Kiruna auf Rang 3 von elf Orten, hinter Fairbanks (3,68) und Yellowknife (2,62). Der Abstand nach oben ist gross: Yellowknife hat 48 % mehr. Nach unten ist er gering: Reykjavik folgt mit 1,70, Tromsø mit 1,69. Zwischen diesen drei Orten liegen 0,08 Index-Punkte, das würde ich nicht gegeneinander ausspielen.
+So gerechnet liegt der März klar vorn. Der November holt ihn erst ein, wenn man mehr als 8,6 Stunden pro Nacht beobachtet. Für eine normale Reise mit ein paar Stunden draussen am Abend würde ich deshalb den März wählen.
 
-Die geomagnetische Breite von 65,7° ist gleich wie bei Fairbanks. Das steckt nicht im Index.
+Der September fehlt in der Tabelle, weil es im Monatsmittel nur 2,6 Stunden pro Nacht richtig dunkel wird.
 
-## Abisko: eine Stunde entfernt, andere Bedingungen
+## März 2027: lieber die erste Hälfte
 
-Abisko liegt rund eine Stunde von Kiruna entfernt (Zug oder Auto) und hat in meinem Ranking einen deutlich tieferen Index (0,58, Rang 10). Der Grund: Meine Wolkenklimatologie basiert auf ERA5, und das Modellraster bildet den dokumentierten Regenschatten-Effekt von Abisko – das sogenannte «Blue Hole» – vermutlich nicht korrekt ab, weil er kleinräumiger ist als die Rasterauflösung. Die Aurora Sky Station auf 900 m Höhe liegt zudem oberhalb tiefer Wolkenschichten, die mein Wert nicht separat erfasst. Kiruna Lapland bestätigt die besonders klare Luft in Abisko. Mein Index unterschätzt Abisko also wahrscheinlich. Wer die Wahl hat, kann beide Orte kombinieren – Unterkunft in Kiruna, Ausflüge nach Abisko bei Wolken über der Stadt.
+Im März werden die Nächte schnell kürzer. Das Monatsmittel von 5,2 Stunden verdeckt das, deshalb hier einzelne Nächte:
 
-## Lage, Licht und Anreise
+<div class="datenblock" style="margin-bottom:16px"><table class="daten">
+<thead><tr><th>Nacht ab</th><th>richtig dunkel (MEZ)</th><th>Dauer</th><th>Mond</th></tr></thead>
+<tbody>
+<tr><td>1. März</td><td>19:52 bis 03:48 Uhr</td><td>7,9 Std.</td><td>abnehmend</td></tr>
+<tr><td><strong>8. März</strong></td><td>20:22 bis 03:15 Uhr</td><td>6,9 Std.</td><td><strong>Neumond</strong></td></tr>
+<tr><td>15. März</td><td>20:57 bis 02:37 Uhr</td><td>5,7 Std.</td><td>erstes Viertel</td></tr>
+<tr><td>22. März</td><td>21:40 bis 01:50 Uhr</td><td>4,2 Std.</td><td>Vollmond</td></tr>
+<tr><td>29. März</td><td>22:51 bis 00:34 Uhr</td><td>1,7 Std.</td><td>abnehmend</td></tr>
+</tbody>
+</table></div>
 
-Kiruna hat rund 18 000 Einwohner. Die Stadt wird seit einigen Jahren wegen des Erzbergbaus von LKAB schrittweise versetzt, das neue Zentrum liegt rund 3 km östlich. Zur Nordlichtbeobachtung nennt Kiruna Lapland den Stadtberg Luossavaara, Camp Ripan (mit abgeschirmter Beleuchtung) und eine Karte mit weiteren dunklen Standorten in der Umgebung. Das sind Angaben der Tourismusstelle, keine eigene Lichtmessung.
+«Richtig dunkel» heisst: Die Sonne steht mehr als 18° unter dem Horizont. Helle Nordlichter sieht man auch in der Dämmerung, schwache eher nicht.
 
-Der Flughafen liegt laut Wikipedia rund 10 km vom alten Stadtzentrum entfernt, rund 4 km vom neuen. Ganzjährige Direktflüge gibt es nach Stockholm (Norwegian, SAS, rund 90 Minuten Flugzeit laut Kiruna Lapland). Saisonal fliegen Eurowings ab Düsseldorf, SAS ab Kopenhagen und Air France ab Paris-CDG. Ein Flughafenbus verkehrt zu den Flugzeiten. Flugpläne ändern sich, prüf sie vor der Planung beim Anbieter.
+Kiruna Lapland gibt für Skandinavien 21 bis 23 Uhr als aktivste Zeit an. Anfang März ist es dann bereits dunkel, Ende März beginnt die Dunkelheit erst gegen Ende dieses Fensters. Ab dem 28. März gilt zudem die Sommerzeit, auf der Uhr ist es also noch eine Stunde später. Am besten passen für mich die Nächte um den Neumond am 8. März.
 
-## Kultur: guovsahas
+## Was meine Zahlen nicht zeigen
 
-Das nordsamische Wort für das Nordlicht ist *guovsahas*, verwandt mit dem Licht der Dämmerung. Kiruna Lapland schreibt, dass die Sámi den Lichtern mit Respekt begegneten: Unter dem Nordlicht respektlos zu pfeifen oder zu joiken galt als gefährlich. Einige Überlieferungen verbanden die Lichter mit den Toten, andere sahen in ihnen einen Zusammenhang mit dem Wetter. Kiruna liegt im samischen Siedlungsgebiet (Sápmi), und die Verbindung ist keine touristische Zutat, sondern Teil der Kulturgeschichte des Ortes.
+Die Wolkenwerte sind Monatsmittel aus dreissig Jahren für die Zeit von 17 bis 7 Uhr. Sie gelten also nicht nur für die dunklen Stunden, und ich kann nicht sagen, ob der Himmel Anfang März so oft klar ist wie Ende März. «Klar» heisst weniger als 25 % Bewölkung.
 
-Weiter: [Warum Dezember nicht automatisch die beste Zeit ist](/nordlichter/guides/warum-nicht-dezember), [der Datenvergleich der Orte](/nordlichter/guides/tromsoe-abisko-oder-yellowknife) und [wie ich rechne](/nordlichter/methodik).
+Auch die Stärke der Nordlichter steckt nicht im Index. Hier spricht ebenfalls einiges für den März: Rund um die Tagundnachtgleichen ist das Erdmagnetfeld im langjährigen Mittel häufiger gestört, was Nordlichter begünstigt. Für eine einzelne Woche lässt sich daraus nichts ableiten.
 
-**Quellen** (abgerufen am 11.10.2026)
+## Bei Wolken nach Abisko?
 
-- [Kiruna Lapland: Northern Lights in Kiruna](https://kirunalapland.se/en/?p=2645) (Saison, Sámi-Kultur, guovsahas, Standorte, Abisko, Camp Ripan)
-- [Kiruna Lapland: Flights to Kiruna](https://kirunalapland.se/en/?p=2660) (Flugzeiten, Eurowings, SAS, Norwegian)
-- [Wikipedia: Kiruna Airport](https://en.wikipedia.org/wiki/Kiruna_Airport) (Distanz, Airlines, Bus 91)
+Abisko liegt 81 km Luftlinie nordwestlich von Kiruna und ist für sein «Blue Hole» bekannt, ein Wolkenloch im Regenschatten der Berge. Meine Daten können den Effekt weder bestätigen noch widerlegen, weil das Wettermodell dafür zu grob ist. Vor der Fahrt würde ich deshalb nicht auf Mittelwerte schauen, sondern auf die Live-Kameras: Das Institut für Weltraumphysik (IRF) betreibt eine Himmelskamera in Kiruna, die Aurora Sky Station eine in Abisko. Mehr dazu auf der [Seite zu Abisko](/nordlichter/orte/abisko).
+
+## Beobachten in Kiruna
+
+Kiruna Lapland, die Tourismusstelle, nennt zwei Plätze in der Stadt: das Gelände von Camp Ripan, wo die Laternen nach unten abgeschirmt sind, und den Stadtberg Luossavaara, am besten ein Stück hinter dem Parkplatz. Im Zentrum stört das Stadtlicht. Eigene Lichtmessungen habe ich nicht.
+
+## Anreise
+
+Auch die Flüge sprechen für den Spätwinter. Eurowings fliegt laut Kiruna Lapland von Februar bis März direkt ab Düsseldorf, SAS von Dezember bis März ab Kopenhagen. Im November führt der Weg über Stockholm-Arlanda, das SAS und Norwegian ganzjährig anfliegen, Flugzeit rund 90 Minuten. Der Flughafen liegt etwa 4 km vom neuen und 10 km vom alten Zentrum entfernt. Flugpläne ändern sich, prüf sie vor der Buchung.
+
+## Meine Einschätzung
+
+Für eine Reise von einigen Tagen würde ich in Kiruna die erste Märzhälfte wählen. Der November ist nur dann besser, wenn du wirklich die ganze Nacht auf Nordlichter warten willst. Zwischen Kiruna und Rovaniemi entscheidet im März nicht der Himmel, die Werte liegen mit 25 und 26 % praktisch gleichauf. Deutlich klarer ist es in Fairbanks, dafür ist die Anreise viel länger.
+
+Weiter: [Abisko](/nordlichter/orte/abisko), [Rovaniemi](/nordlichter/orte/rovaniemi), [Saariselkä](/nordlichter/orte/saariselkae), [alle Orte im Vergleich](/nordlichter/orte) und [wie ich rechne](/nordlichter/methodik).
+
+**Quellen**
+
+- Dunkelheit und Mondphasen: eigene Berechnung (skyfield/DE421)
+- Wolken: ERA5-Reanalyse 1995–2024 (Copernicus Climate Change Service), eigene Auswertung
+- Aktivste Uhrzeit, Beobachtungsorte, Live-Kameras: [Kiruna Lapland: Northern Lights in Kiruna](https://kirunalapland.se/en/?p=2645)
+- Flüge: [Kiruna Lapland: Flights to Kiruna](https://kirunalapland.se/en/?p=2660), Distanz zum Flughafen: [Wikipedia: Kiruna Airport](https://en.wikipedia.org/wiki/Kiruna_Airport)
+- Häufung um die Tagundnachtgleichen: [EarthSky: Aurora season](https://earthsky.org/sun/aurora-season-auroras-equinox-connection/)
+
+Webquellen abgerufen am 22.12.2026.
