@@ -98,8 +98,10 @@ Rückstands über das bessere Wetter wieder auf.
 das ist die eigentlich wichtige Botschaft: In Südspanien liegen alle Optionen zwischen
 67 % und 82 %, also im Bereich "wahrscheinlich gut, aber nicht sicher". Statt sich auf
 einen Ort zu versteifen, ist die richtige Strategie hier **Mobilität**: Unterkunft
-buchen, wo es Verfügbarkeit und Preis erlauben, am Finsternismorgen den Satellitenfilm
-anschauen und notfalls 30 bis 60 Minuten fahren. Genau diese Flexibilität ist der grösste
+buchen, wo es Verfügbarkeit und Preis erlauben, am Vorabend nach der Prognose entscheiden
+und einen längeren Ortswechsel dann gleich antreten. Am Finsternismorgen zeigt der
+Satellitenfilm, ob sich noch ein kurzer Weg lohnt. Was das Ausweichen an Totalität kostet,
+steht auf der [Tarifa-Seite](/sonnenfinsternis/orte/tarifa). Genau diese Flexibilität ist der grösste
 Vorteil, den Andalusien gegenüber jedem Flugreiseziel hat.
 
 Wer die Wahl zwischen mehreren Küstenorten hat, sollte dabei den Osten mitprüfen: An der
