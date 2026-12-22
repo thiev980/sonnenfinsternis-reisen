@@ -10,3 +10,4 @@ sofi-pipeline/data/era5_nordlicht/
 .DS_Store
 *.log
 sofi-pipeline/data/smhi_cache/
+sofi-pipeline/data/fmi_cache/
